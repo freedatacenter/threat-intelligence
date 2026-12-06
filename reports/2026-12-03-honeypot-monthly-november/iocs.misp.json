@@ -1,0 +1,1360 @@
+{
+  "Event": {
+    "uuid": "0844bc30-2acc-5f04-a37a-8b90e0b20861",
+    "info": "[TLP:CLEAR] Honeypot Fleet: Monthly Threat Report, November 2026",
+    "date": "2026-12-03",
+    "timestamp": "1796256000",
+    "publish_timestamp": "1796256000",
+    "threat_level_id": "2",
+    "distribution": "3",
+    "analysis": "2",
+    "Attribute": [
+      {
+        "uuid": "5e782871-5ede-583b-84a8-1584018ea9cb",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "217.60.102.5",
+        "to_ids": true,
+        "comment": "RedTail: HTTPS command server (path /sh), active all month, seen in both SSH and Docker",
+        "distribution": "5"
+      },
+      {
+        "uuid": "7e851865-0061-5e72-a555-0fe647c4e252",
+        "type": "url",
+        "category": "External analysis",
+        "value": "https://217.60.102.5/sh",
+        "to_ids": true,
+        "comment": "RedTail: HTTPS command server (path /sh), active all month, seen in both SSH and Docker",
+        "distribution": "5"
+      },
+      {
+        "uuid": "7f2d5fb3-bfb9-5c1b-9ddf-d57d58f21cad",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "160.119.66.206",
+        "to_ids": true,
+        "comment": "Alsycon: distribution of kla.sh and bins/net.<arch> (314 downloads), third month in a row",
+        "distribution": "5"
+      },
+      {
+        "uuid": "91f4dce1-b9ef-52af-98e7-10b4844d9704",
+        "type": "url",
+        "category": "External analysis",
+        "value": "http://160.119.66.206/bins/kla.sh",
+        "to_ids": true,
+        "comment": "Alsycon: distribution of kla.sh and bins/net.<arch> (314 downloads), third month in a row",
+        "distribution": "5"
+      },
+      {
+        "uuid": "aa9a7dd8-1c6f-524a-8f8c-ec6a9808b57d",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "185.93.89.72",
+        "to_ids": true,
+        "comment": "Long-running Mirai loader for Telnet devices: the server still serves no file to any of hundreds of attempts",
+        "distribution": "5"
+      },
+      {
+        "uuid": "6aeb3561-587c-5731-a91e-acee8212392e",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "85.88.6.50",
+        "to_ids": true,
+        "comment": "New Mirai brand titanjr: 8 builds for different architectures, 180 downloads in one day; unknown to MalwareBazaar on the capture date",
+        "distribution": "5"
+      },
+      {
+        "uuid": "f986ac43-908f-5e68-ab18-3678785059f7",
+        "type": "url",
+        "category": "External analysis",
+        "value": "http://85.88.6.50/huhu/titanjr.x86_32",
+        "to_ids": true,
+        "comment": "New Mirai brand titanjr: 8 builds for different architectures, 180 downloads in one day; unknown to MalwareBazaar on the capture date",
+        "distribution": "5"
+      },
+      {
+        "uuid": "34bcc6e9-ad5c-5704-abd7-8c10cadb6d45",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "169.128.70.53",
+        "to_ids": true,
+        "comment": "Mirai builds bot_x86_64_c (124 downloads; interrupted transfers produced 10 more \"incomplete\" hashes)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "d43d2d1d-070c-5120-a303-6a1f2f1cf1f3",
+        "type": "url",
+        "category": "External analysis",
+        "value": "http://169.128.70.53:8000/bot_x86_64_c",
+        "to_ids": true,
+        "comment": "Mirai builds bot_x86_64_c (124 downloads; interrupted transfers produced 10 more \"incomplete\" hashes)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "d9da822a-10c2-5bf2-8b77-f087ac326509",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "172.104.55.229",
+        "to_ids": true,
+        "comment": "The iran.* line: same cat.sh template with an architecture list; hosting moved from bulletproof to cloud (Linode)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "a9c94fbe-cc70-54dc-a3cd-0b8886844c86",
+        "type": "url",
+        "category": "External analysis",
+        "value": "http://172.104.55.229/cat.sh",
+        "to_ids": true,
+        "comment": "The iran.* line: same cat.sh template with an architecture list; hosting moved from bulletproof to cloud (Linode)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "09362715-6d4b-5bb0-9f78-5cc53e9b82c6",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "181.214.147.65",
+        "to_ids": true,
+        "comment": "The iran.* line: same cat.sh template with an architecture list; hosting moved from bulletproof to cloud (Linode)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "13eb63e8-7ee1-5bd4-972a-3f6b0ae833ed",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "194.147.58.39",
+        "to_ids": true,
+        "comment": "Go flooder (DDoS bot), Contabo; signature engines do not detect it",
+        "distribution": "5"
+      },
+      {
+        "uuid": "bfeadc2a-34ed-52d6-b824-c1568af883bc",
+        "type": "url",
+        "category": "External analysis",
+        "value": "http://194.147.58.39:8123/bot_x86_64",
+        "to_ids": true,
+        "comment": "Go flooder (DDoS bot), Contabo; signature engines do not detect it",
+        "distribution": "5"
+      },
+      {
+        "uuid": "a709eded-4e8e-5be3-a632-5f66a0d98255",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "37.221.79.4",
+        "to_ids": true,
+        "comment": "Mirai-family drop zones, one day of activity each",
+        "distribution": "5"
+      },
+      {
+        "uuid": "1f077050-31fe-5b85-a4ad-cfb792a7704b",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "78.154.103.13",
+        "to_ids": true,
+        "comment": "Mirai-family drop zones, one day of activity each (port 14505, /load[.]sh)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "2e511dec-6bb1-51ab-a777-3d82072cfb53",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "66.78.40.161",
+        "to_ids": true,
+        "comment": "Mirai-family drop zones, one day of activity each (/mirai_x86_64)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "c1f552c7-a4d4-58fd-a6f8-14649d3c65ba",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "2.27.154.146",
+        "to_ids": true,
+        "comment": "The kla.sh template (bins/$ARCH) survived the departure of Storm Industries and moved to new hosts",
+        "distribution": "5"
+      },
+      {
+        "uuid": "c90f9be1-2cb0-5051-bc87-15c94555e512",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "45.86.68.34",
+        "to_ids": true,
+        "comment": "The kla.sh template (bins/$ARCH) survived the departure of Storm Industries and moved to new hosts",
+        "distribution": "5"
+      },
+      {
+        "uuid": "53d6e958-3eea-55f5-a3ae-6502d08889d5",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "137.175.75.11",
+        "to_ids": true,
+        "comment": "The kla.sh template (bins/$ARCH) survived the departure of Storm Industries and moved to new hosts",
+        "distribution": "5"
+      },
+      {
+        "uuid": "b1e20420-248f-5071-89b6-ee56e7ad3007",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "109.160.32.165",
+        "to_ids": true,
+        "comment": "BANATSYNC (AS198364): SSH brute force in equal quotas from a block of adjacent addresses",
+        "distribution": "5"
+      },
+      {
+        "uuid": "2a08548e-0919-5690-9cb5-4b9e51a41260",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "109.160.32.176",
+        "to_ids": true,
+        "comment": "BANATSYNC (AS198364): SSH brute force in equal quotas from a block of adjacent addresses",
+        "distribution": "5"
+      },
+      {
+        "uuid": "647b8e54-07cf-5f42-9fd5-3f18a4066967",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "109.160.32.137",
+        "to_ids": true,
+        "comment": "BANATSYNC (AS198364): SSH brute force in equal quotas from a block of adjacent addresses",
+        "distribution": "5"
+      },
+      {
+        "uuid": "445d605d-6a24-51c2-87a0-f68639613cdb",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "109.160.32.109",
+        "to_ids": true,
+        "comment": "BANATSYNC (AS198364): SSH brute force in equal quotas from a block of adjacent addresses",
+        "distribution": "5"
+      },
+      {
+        "uuid": "71b5e53e-a356-5ca9-9465-aaefbea5fb26",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "45.135.141.0/24",
+        "to_ids": true,
+        "comment": "New SSH brute-force farm: ≈390 addresses, one client fingerprint",
+        "distribution": "5"
+      },
+      {
+        "uuid": "dd16444a-dee6-5035-921e-f4c89a685fad",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "45.135.142.0/24",
+        "to_ids": true,
+        "comment": "New SSH brute-force farm: ≈390 addresses, one client fingerprint (AS198798)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "272c7c0e-c7a9-5cc1-831e-eccc8f5a4947",
+        "type": "hasshserver-md5",
+        "category": "Network activity",
+        "value": "bf7dbf67fa9b26ee9f9deb99c49320ba",
+        "to_ids": true,
+        "comment": "New SSH brute-force farm: ≈390 addresses, one client fingerprint",
+        "distribution": "5"
+      },
+      {
+        "uuid": "a05db80f-33da-520c-b6e8-477b5fb8c8ef",
+        "type": "hasshserver-md5",
+        "category": "Network activity",
+        "value": "01ca35584ad5a1b66cf6a9846b5b2821",
+        "to_ids": true,
+        "comment": "Brute-force tool of disposable VPS (SSH-2.0-Go client): same fingerprint as in September and October, the tool is still alive",
+        "distribution": "5"
+      },
+      {
+        "uuid": "47882ad3-7f4e-5e60-a390-1b6225aa1517",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "103.39.108.200",
+        "to_ids": true,
+        "comment": "Hunting operator: GPU hosts, container escape, file reads and SSRF through Ollama model create/copy functions; active across all services",
+        "distribution": "5"
+      },
+      {
+        "uuid": "f89fcb6a-570a-515f-9224-cbc2c68223ec",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "172.96.160.134",
+        "to_ids": true,
+        "comment": "Hunting operator: .env search and ≈618k PostgreSQL login attempts in one day against Supabase, Coolify, n8n and other self-hosted platform roles",
+        "distribution": "5"
+      },
+      {
+        "uuid": "227e1e51-03d4-5a3b-b2d5-98588a6147a8",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "108.165.95.10",
+        "to_ids": true,
+        "comment": "Nodestop: l.sh loader in Docker and, at the same time, in kubelet (the only kubelet payload of the month); neighbour of the October address",
+        "distribution": "5"
+      },
+      {
+        "uuid": "684d8715-6d51-5f24-9b22-f5460dd0ced4",
+        "type": "url",
+        "category": "External analysis",
+        "value": "http://108.165.95.10/l.sh",
+        "to_ids": true,
+        "comment": "Nodestop: l.sh loader in Docker and, at the same time, in kubelet (the only kubelet payload of the month); neighbour of the October address",
+        "distribution": "5"
+      },
+      {
+        "uuid": "b6382e73-aceb-5216-947b-3f0222604795",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "45.198.224.164",
+        "to_ids": true,
+        "comment": "VPSVAULT is back in Docker: privileged container with the host root, serves its own payload",
+        "distribution": "5"
+      },
+      {
+        "uuid": "5cee287f-6d4a-599b-b3d4-3f67484587a2",
+        "type": "url",
+        "category": "External analysis",
+        "value": "http://45.198.224.164/l_docker.sh",
+        "to_ids": true,
+        "comment": "VPSVAULT is back in Docker: privileged container with the host root, serves its own payload",
+        "distribution": "5"
+      },
+      {
+        "uuid": "65f9adda-9418-50a9-a3a0-c7ef0d19efea",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "13.140.176.128",
+        "to_ids": true,
+        "comment": "Contabo: gm binary with its own C2, egress check, fallback cron",
+        "distribution": "5"
+      },
+      {
+        "uuid": "bdd06a97-5646-55b0-b5e0-354049e8f23c",
+        "type": "url",
+        "category": "External analysis",
+        "value": "https://13.140.176.128/gm/bin",
+        "to_ids": true,
+        "comment": "Contabo: gm binary with its own C2, egress check, fallback cron",
+        "distribution": "5"
+      },
+      {
+        "uuid": "05795156-9b66-5287-bbfa-2033d5577d18",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "2.57.122.176",
+        "to_ids": true,
+        "comment": "c.sh loader in a privileged container, a 4-minute loop",
+        "distribution": "5"
+      },
+      {
+        "uuid": "43362542-edf4-53fe-98f0-43228ab4e4c4",
+        "type": "url",
+        "category": "External analysis",
+        "value": "https://2.57.122.176.nip.io/c.sh",
+        "to_ids": true,
+        "comment": "c.sh loader in a privileged container, a 4-minute loop",
+        "distribution": "5"
+      },
+      {
+        "uuid": "f7176cc8-67a3-579b-a772-2c76357f68b6",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "node-status-sync.net",
+        "to_ids": true,
+        "comment": "Docker loader with a cron entry in the container, fallback domain",
+        "distribution": "5"
+      },
+      {
+        "uuid": "2d2741d3-3d28-5bd1-b61e-fe3671d20ae6",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "exportrelay.net",
+        "to_ids": true,
+        "comment": "Docker loader with a cron entry in the container, fallback domain",
+        "distribution": "5"
+      },
+      {
+        "uuid": "2368b0f4-f8f0-5d3b-afc7-2c1ac3396fd0",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "45.9.148.86",
+        "to_ids": true,
+        "comment": "Docker loader with a cron entry in the container, fallback domain (port 45876)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "547ea959-ef2c-560e-b8f5-75e5ff2cb85f",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "77.239.124.124",
+        "to_ids": true,
+        "comment": "Payload distribution by the BANATSYNC operator through Docker (port 8085, /a64sr, /x86sr)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "3e31b9b6-9f7e-5313-bd4b-e1b9ae0b9e9d",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "cdn.876553.xyz",
+        "to_ids": true,
+        "comment": "Two domains tied together by a shared path token; stg.sh loader",
+        "distribution": "5"
+      },
+      {
+        "uuid": "7a04a4aa-1752-577f-9065-822f701be3ec",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "123872.xyz",
+        "to_ids": true,
+        "comment": "Two domains tied together by a shared path token; stg.sh loader (path /Q1fc8a9OCb7AsC6f/dl/)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "b114c6b2-ae69-543a-880a-df4af87406b9",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "118.195.196.96",
+        "to_ids": true,
+        "comment": "XMRig miner distribution with five executors on one wallet (port 9292, /xmrig.tar.gz)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "4413813e-6d5a-53de-840f-cefbd1267244",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "176.65.144.200",
+        "to_ids": true,
+        "comment": "Miner in Docker (DEDIK), 192 state-changing requests",
+        "distribution": "5"
+      },
+      {
+        "uuid": "99258cab-7fcf-55ef-9cb4-ab220b28a9f5",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "202.61.157.157",
+        "to_ids": true,
+        "comment": "cron write through an Ollama model name (traversal in /api/create), XMRig on MoneroOcean",
+        "distribution": "5"
+      },
+      {
+        "uuid": "2700c572-40b8-531c-8012-2c391059e62d",
+        "type": "text",
+        "category": "Other",
+        "value": "88tmvbQesCpXsR2G6mSeashV453PWJ5EQDWm2mLfGQMW8g4t1Zdm3A1LdVWtt1dRqgGNqjFAiUgP8MN1GdZx33kK5bcNDnC",
+        "to_ids": false,
+        "comment": "Monero wallet — Miner wallet, five Docker executors",
+        "distribution": "5"
+      },
+      {
+        "uuid": "622b8711-e4b0-5b4f-831f-4c6389a2fda1",
+        "type": "text",
+        "category": "Other",
+        "value": "89DAyqEcYFseDteEHrwbYP6MR19z79UmLZqZoJpUW6Cg3GK9M43TVRsXE8HP3q4JewcaEVdYpgB5q4BwL8qKwf2e4WNbVb1",
+        "to_ids": false,
+        "comment": "Monero wallet — Miner wallet, five Docker executors",
+        "distribution": "5"
+      },
+      {
+        "uuid": "1caa088c-40bd-5e1f-99f8-a9dd0f0716aa",
+        "type": "text",
+        "category": "Other",
+        "value": "45zFhGRUgZNWPMMv7e6CLC6iZi9EmuauXd1nTGB4AXd1iZLc1NFLP44gk6agwoHR8piM1gULZvE7CeUopwzZpjNCRo4iaL5",
+        "to_ids": false,
+        "comment": "Monero wallet — Miner wallet (DEDIK)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "01d14bfb-6af3-58fb-8731-135f1dbfe7d0",
+        "type": "text",
+        "category": "Other",
+        "value": "4A6ikX2F2BPNqxQQcsJ2PVcEbsMMmdNK6hdo2uCAZUgA62ufMTD6K8daDQYNzLsMJdcEx1MjJnuLmSwXdZFbF2TCHh2u8fL",
+        "to_ids": false,
+        "comment": "Monero wallet — Miner wallet (SRBMiner)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "c922ebbc-33d2-56bb-8e42-e9d791bca7eb",
+        "type": "text",
+        "category": "Other",
+        "value": "44CmmBHEkaV5cdptrgeGuk2oWoQMoZr3udDVEFJbcYujZ15X4Ah4wJTEWqyBsE4EtJRZrUfsQapnnRyCUHKGYGxt6ErjnZd",
+        "to_ids": false,
+        "comment": "Monero wallet — Wallet from the cron entry written through Ollama",
+        "distribution": "5"
+      },
+      {
+        "uuid": "34cdfa88-b354-5525-bf01-06369416cc51",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "201.79.140.45",
+        "to_ids": true,
+        "comment": "Five successful logins to the industrial decoy VNC within four days, a new dictionary run before each; same trace: one screenshot, zero keystrokes",
+        "distribution": "5"
+      },
+      {
+        "uuid": "1d974d7b-3e2b-5db4-ba24-491e9edb1e70",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "165.245.160.143",
+        "to_ids": true,
+        "comment": "Successful login at the end of the month after ≈2.6k attempts; same trace",
+        "distribution": "5"
+      },
+      {
+        "uuid": "a82707fc-6fef-5442-814c-48b388f82d25",
+        "type": "AS",
+        "category": "Network activity",
+        "value": "AS398019",
+        "to_ids": false,
+        "comment": "Context, not a blocking recommendation: A reusable-hosting cluster produced 43.6% of VNC brute force in ten days, an even split of ≈40k attempts per address",
+        "distribution": "5"
+      },
+      {
+        "uuid": "c9945c49-ee22-5527-a0ac-7bf2e8d96a6a",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "c302978da2e06096d88ee757aeb8784015b4e041c500ff6c944516d0d5704f3b",
+        "to_ids": true,
+        "comment": "Hupigon/Zombie (PE), SMB; delivery and C2 on addresses of one ChinaNet /24 (49[.]68[.]125[.]245, 49[.]68[.]125[.]246)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "cad98f06-e167-5387-b161-795f65b5e053",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "fc9dbd6ae68757b53581100927f2a6f7c54a8bfaa783191764490a9b05880318",
+        "to_ids": true,
+        "comment": "Conficker DLL (SMB): 99.4% of downloads on the US node",
+        "distribution": "5"
+      },
+      {
+        "uuid": "e0832413-c11b-5948-b3a2-83043cd9d00a",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "7609eaa29fe7ecdc23e309407c0ea7893081da7e6eeb6ab836e85467377a16dc",
+        "to_ids": true,
+        "comment": "Go flooder bot_x86_64 from 194[.]147[.]58[.]39",
+        "distribution": "5"
+      },
+      {
+        "uuid": "572b0543-8e7d-531d-871d-0417bfbae8cd",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "e27c2143dbc75d79a0690f4f01f9652d8ba3f44eeee9fb225dde6d8644d56905",
+        "to_ids": true,
+        "comment": "titanjr.x86_32 (named newcron)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "6bdedde4-3b67-58a4-bde2-cf800035da31",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "b8e234431645d90e31f40baf2c36eb8e3d23bd11068da2117a0a6aa8472fecc6",
+        "to_ids": true,
+        "comment": "huhu/titanjr.x86_32 from 85[.]88[.]6[.]50",
+        "distribution": "5"
+      },
+      {
+        "uuid": "5026b4c8-c4c3-532e-a276-079544fa19f9",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "ba2d900cd647418179a647f55c833d37a76986753ca3dd784eaae791de3a8155",
+        "to_ids": true,
+        "comment": "all.sh from 85[.]88[.]6[.]50",
+        "distribution": "5"
+      },
+      {
+        "uuid": "0f02d9eb-cd72-58d3-9d09-39b8e267c83c",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "87537815e7d20d9abc0eaedd640ab9d6084f0c05cab666f43a508c2f1f56592a",
+        "to_ids": true,
+        "comment": "vcimanagement.x86 (masqueraded Mirai; unknown to MalwareBazaar)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "59d6315a-eaa4-505a-84ba-55aac39cf27b",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "3d428ad3ada0e74c3d52ba5cbe6bde1e2b1a3ca922a8c37135cef1f225ce8934",
+        "to_ids": true,
+        "comment": "iran.x86_64 from 172[.]104[.]55[.]229",
+        "distribution": "5"
+      },
+      {
+        "uuid": "8343c15c-f2e2-59ea-8ded-b4fb505620b9",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "47225c4d98164ecd6ba909b6251f52c59317eb0c1abf29f277e9c771416a37db",
+        "to_ids": true,
+        "comment": "cat.sh from 172[.]104[.]55[.]229",
+        "distribution": "5"
+      },
+      {
+        "uuid": "ec4f68ca-a263-537f-ac08-e308cf58d5e2",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "1c74be952cebc15bea8151df49e10c39609714299da6b99052cf8a74a1887c47",
+        "to_ids": true,
+        "comment": "cat.sh from 181[.]214[.]147[.]65",
+        "distribution": "5"
+      },
+      {
+        "uuid": "f5c6bd48-b4d8-5e0d-9e85-1ffff92761df",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "2b9ff957accb416c7e02242beec810c49e0374c665e8ff313d220551ca49803b",
+        "to_ids": true,
+        "comment": "bot_x86_64_c from 169[.]128[.]70[.]53 (full builds)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "7a1741d9-fadd-5140-987a-b661aae1e84e",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "e730b5c87978f67e0b5aee81d867834b079f3bf5bc90991ea84df9d1a3088ba0",
+        "to_ids": true,
+        "comment": "bot_x86_64_c from 169[.]128[.]70[.]53 (full builds)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "da1a97d4-f1cb-5c17-bb0e-069da64b0c4c",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "3674a103804cac96027fe1cf62aaab4948c1d547d1c885542177a263103b4260",
+        "to_ids": true,
+        "comment": "bins/net.x86_64 and bins/kla.sh from 160[.]119[.]66[.]206 (same hashes as in September and October)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "8c6795c3-42d1-58b0-8e4d-6aa40a01c0da",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "39be6853a8204ce6455a373a6ffb4cb4672d4a62d90be69f7d6eeb66cda10b96",
+        "to_ids": true,
+        "comment": "bins/net.x86_64 and bins/kla.sh from 160[.]119[.]66[.]206 (same hashes as in September and October)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "ca656823-c04d-5290-8342-2d0a9759f424",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "7f50248856c8f51426457c0b6589425a8a4c659c11b8c5c6be1aea019db19622",
+        "to_ids": true,
+        "comment": "mirai_x86_64 from 66[.]78[.]40[.]161",
+        "distribution": "5"
+      },
+      {
+        "uuid": "38ae5df0-8d34-5e36-bf71-153b1c75f6d8",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "179.43.151.136",
+        "to_ids": true,
+        "comment": "Landing farm of the accounting-service SMS-code theft line; the farm has been running since late September",
+        "distribution": "5"
+      },
+      {
+        "uuid": "49381b1d-0af0-5eab-bd57-6fcffbaa2942",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "141.255.165.108",
+        "to_ids": true,
+        "comment": "Own Postfix servers of the line (drip sending: one message per connection every 20-60 minutes)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "6923948f-c83c-5fe1-af5d-dcba7df754ca",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "179.43.178.95",
+        "to_ids": true,
+        "comment": "Own Postfix servers of the line (drip sending: one message per connection every 20-60 minutes)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "77187332-ea74-559e-84d3-dad640d8cba3",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "160.119.71.102",
+        "to_ids": true,
+        "comment": "Sending nodes of the AI-vendor billing line (individual hosts, not the whole /24)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "bc91e3a0-24b6-575d-9f66-405c46302437",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "160.119.71.58",
+        "to_ids": true,
+        "comment": "Sending nodes of the AI-vendor billing line (individual hosts, not the whole /24)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "ee53d75d-374d-512d-8cb5-b31582935152",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "45.9.168.238",
+        "to_ids": true,
+        "comment": "Nodes of the line with its own domains and valid SPF/DKIM",
+        "distribution": "5"
+      },
+      {
+        "uuid": "3d72cc8a-dfff-50d9-b8a3-a30d3dc40806",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "45.9.168.251",
+        "to_ids": true,
+        "comment": "Nodes of the line with its own domains and valid SPF/DKIM",
+        "distribution": "5"
+      },
+      {
+        "uuid": "5c982212-a110-5d75-b568-4a540ead2583",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "185.132.177.8",
+        "to_ids": true,
+        "comment": "Sending nodes of phishing impersonating a Spanish bank (WorldStream)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "33598204-a14c-54aa-933a-e120fd7121be",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "185.132.177.45",
+        "to_ids": true,
+        "comment": "Sending nodes of phishing impersonating a Spanish bank (WorldStream)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "b86502c7-a34f-528a-a193-35710ee60342",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "185.132.177.81",
+        "to_ids": true,
+        "comment": "Sending nodes of phishing impersonating a Spanish bank (WorldStream)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "292efa5e-27ec-51b7-8577-627b44544df0",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "91.188.254.51",
+        "to_ids": true,
+        "comment": "PayPal-themed line (wave 2): landing/node",
+        "distribution": "5"
+      },
+      {
+        "uuid": "8fcc2859-88f8-5d0d-8f4d-d64174bd3186",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "91.188.254.14",
+        "to_ids": true,
+        "comment": "PayPal-themed line (wave 2): landing/node",
+        "distribution": "5"
+      },
+      {
+        "uuid": "ae93b240-ca26-5718-9836-31419873974c",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "85.155.15.129",
+        "to_ids": true,
+        "comment": "Sending node of the AgentTesla wave (JS - LuaJIT - Donut)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "75dc6f67-a59b-513f-9f41-d11da585ac14",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "103.77.214.238",
+        "to_ids": true,
+        "comment": "Sending node for request-for-quotation malware and, at the same time, 419 scam mail",
+        "distribution": "5"
+      },
+      {
+        "uuid": "128b0aef-fa88-51ba-96a4-9136f9c252ab",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "43.228.157.174",
+        "to_ids": true,
+        "comment": "Sending nodes of XWorm V7.1 and the LuaJIT MSI (AS403005)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "fe7c70f4-66b6-5544-acc1-4a16dfc35738",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "43.228.157.41",
+        "to_ids": true,
+        "comment": "Sending nodes of XWorm V7.1 and the LuaJIT MSI (AS403005)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "047d0e57-b172-516b-a9f0-14b6cd771622",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "155.103.71.166",
+        "to_ids": true,
+        "comment": "XWorm V7.1: C2 (extracted statically) (port 2525)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "60a81313-d24b-5a5b-baf8-7d3352c09d11",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "194.116.236.41",
+        "to_ids": true,
+        "comment": "Remcos: C2 (configuration from public sources) (port 2404)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "8c2b4bd8-a1de-5e3b-aac1-6fcf0b1a7a43",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "docusnview.com",
+        "to_ids": true,
+        "comment": "Accounting-service SMS-code theft line: landings for US addresses only, exfiltration to Telegram",
+        "distribution": "5"
+      },
+      {
+        "uuid": "dbb3ac63-538c-50d4-b775-d61918a6a93e",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "amdbn.com",
+        "to_ids": true,
+        "comment": "Accounting-service SMS-code theft line: landings for US addresses only, exfiltration to Telegram",
+        "distribution": "5"
+      },
+      {
+        "uuid": "030e7d39-0374-5c67-9209-4c7a180b9223",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "qbookvb.com",
+        "to_ids": true,
+        "comment": "Accounting-service SMS-code theft line: landings for US addresses only, exfiltration to Telegram",
+        "distribution": "5"
+      },
+      {
+        "uuid": "73bf34ce-b565-5c71-86b6-b82f31521b90",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "ohiocommunitycolleges.com",
+        "to_ids": true,
+        "comment": "The \"payment schedule\" line with landing auto-replacement: the new domain got a certificate 45 seconds after the old one entered redemption",
+        "distribution": "5"
+      },
+      {
+        "uuid": "cce46420-951a-5204-9172-bc9626290a97",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "collegeofdallas.com",
+        "to_ids": true,
+        "comment": "The \"payment schedule\" line with landing auto-replacement: the new domain got a certificate 45 seconds after the old one entered redemption",
+        "distribution": "5"
+      },
+      {
+        "uuid": "9b4f3ce8-7a8a-55f3-8b8e-d69acb575881",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "corporation-anthropic.help",
+        "to_ids": true,
+        "comment": "AI-vendor billing, waves 3-4: the .help/.com pair registered in the same second; landing behind an IP gate",
+        "distribution": "5"
+      },
+      {
+        "uuid": "57a1b6db-efa6-5e6f-8dcc-e2510463c381",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "providers.corporation-anthropic.help",
+        "to_ids": true,
+        "comment": "AI-vendor billing, waves 3-4: the .help/.com pair registered in the same second; landing behind an IP gate",
+        "distribution": "5"
+      },
+      {
+        "uuid": "2f27313a-9b5b-5fb6-a6a5-d48d8ecda5d5",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "corporation-anthropic.com",
+        "to_ids": true,
+        "comment": "AI-vendor billing, waves 3-4: the .help/.com pair registered in the same second; landing behind an IP gate",
+        "distribution": "5"
+      },
+      {
+        "uuid": "e77aa31f-6e8f-5861-bace-d2d81d024722",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "turnmaps.com",
+        "to_ids": true,
+        "comment": "Line with the victim address in the URL fragment (AES-GCM wrapper) and a collector on livemala[.]com",
+        "distribution": "5"
+      },
+      {
+        "uuid": "a57f6934-47ac-5d3f-ac6b-bdfe94f8d8c2",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "livemala.com",
+        "to_ids": true,
+        "comment": "Line with the victim address in the URL fragment (AES-GCM wrapper) and a collector on livemala[.]com",
+        "distribution": "5"
+      },
+      {
+        "uuid": "9a5a5db1-312e-59fe-a37d-0f4c2ffa554d",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "epvsn.com",
+        "to_ids": true,
+        "comment": "American Express clones: transaction dispute and \"KYC\", wave 4 moved to its own domain",
+        "distribution": "5"
+      },
+      {
+        "uuid": "fdc1460c-3356-5b4e-b0c4-718b1342a311",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "documentcrewllc.vu",
+        "to_ids": true,
+        "comment": "American Express clones: transaction dispute and \"KYC\", wave 4 moved to its own domain",
+        "distribution": "5"
+      },
+      {
+        "uuid": "1266b971-a4b1-5ccd-a60d-00bc1aa77d20",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "meta-support-cont.com",
+        "to_ids": true,
+        "comment": "Meta-Verified: new sending domain (registered 5 days before the wave) with its own DKIM",
+        "distribution": "5"
+      },
+      {
+        "uuid": "52a4f13b-9111-5215-8da6-07fa6634a7ad",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "verified-blue-badge.com",
+        "to_ids": true,
+        "comment": "Meta-Verified: new sending domain (registered 5 days before the wave) with its own DKIM",
+        "distribution": "5"
+      },
+      {
+        "uuid": "5036de46-56d7-5458-8507-d1e9942257c7",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "foodchopson.com",
+        "to_ids": true,
+        "comment": "AgentTesla: FTP exfiltration C2 (domain registered 5 days before the wave) (ftp[.]foodchopson[.]com)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "5361d03e-0d9a-5c04-b39f-f4c85bc2f582",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "ikukuomaproject.com",
+        "to_ids": true,
+        "comment": "Remcos: C2 domains (port 2404)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "6e95471e-0d97-52cc-b5df-7914b2cb59ff",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "ikukuomaproject1.com",
+        "to_ids": true,
+        "comment": "Remcos: C2 domains (port 2404)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "443a7982-7ba1-55ae-a7bb-3f31d72a7422",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "ikukuomaproject2.com",
+        "to_ids": true,
+        "comment": "Remcos: C2 domains (port 2404)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "2954b572-9df3-5caa-9d99-467b1cc76c9b",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "sky-sun.lol",
+        "to_ids": true,
+        "comment": "Fake \"vote\" with a Telegram Web fork (session capture)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "42ff192c-0cef-5505-988e-416048b48205",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "288aa86cabee534331fbc449fdf1e053a1e770bbe17052287ad8de044a9e33b3",
+        "to_ids": true,
+        "comment": "AgentTesla JS dropper (3.5 MB, strips MOTW)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "c74caa20-aceb-5322-8c95-421616d7783a",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "881a480557ccaea7c34dc5cf22de9a04ca2f9b6d3888e500b3f0f388fe8b187e",
+        "to_ids": true,
+        "comment": "XWorm V7.1 (PE)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "1d51f05e-2397-5f30-82ce-5ed31041b5bb",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "2a6a464d51049914ef69839ef9fc21c02bae93319fa4f4174d87f9370c9bd491",
+        "to_ids": true,
+        "comment": "Remcos (final stage)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "f43433d6-fbc6-5664-8f4c-699aedf32143",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "7fc928541732c566f10985e64d830030aedb3e527bb93b7a39186cb6e31cb38e",
+        "to_ids": true,
+        "comment": "MSI installer (WiX) launching LuaJIT and obfuscated Lua",
+        "distribution": "5"
+      },
+      {
+        "uuid": "0ed3f136-bd76-59d5-bbb5-54b7dabef7de",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "399336b102cbf4f8ab883ede01def611329d8ddb5b81c5e28b22be9738065871",
+        "to_ids": true,
+        "comment": "Noogen.Validation.dll (Cassandra crypter, RFQ malware)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "fe66aef9-e250-54cc-b6b6-41118d2008b3",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "3fdaef892fd83d11eb966a401e398ce687b9293030dc441f301df506c90ceee5",
+        "to_ids": true,
+        "comment": "Wrapper of the own-domain line kit",
+        "distribution": "5"
+      },
+      {
+        "uuid": "d6f46fbc-c46f-5205-b7dc-a7f260a9c592",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "c12f62984915a56f8dacf671460ac44957dfba89d3d51d60a60a374ea9e689a3",
+        "to_ids": true,
+        "comment": "Callback locker (Windows / Apple): the same kit, the operator moved from Azure Static Website to CloudFront",
+        "distribution": "5"
+      },
+      {
+        "uuid": "c69fdf59-7583-5571-9b61-eb307c5ed9b8",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "1760ff1fbeb2f658a63da54843fb979e961cb7cd406fb8faac9c98812356ae71",
+        "to_ids": true,
+        "comment": "Callback locker (Windows / Apple): the same kit, the operator moved from Azure Static Website to CloudFront",
+        "distribution": "5"
+      },
+      {
+        "uuid": "904339fb-6b89-5b22-9e28-39386a2cd330",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "41b89a3c4e9fd7d597cdbe4d8c5e4ab7cf9c4c6e2b973bfa04c386872541be05",
+        "to_ids": true,
+        "comment": "Meta-Verified kit (index~1)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "f558b4e5-9b70-5120-98ac-584a932b14b6",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "ebccf58744c1a1138321409d601408542a1b59d6078ebae2e8a4649053596123",
+        "to_ids": true,
+        "comment": "Meta-Verified kit (index~1)",
+        "distribution": "5"
+      }
+    ],
+    "Tag": [
+      {
+        "name": "tlp:clear"
+      },
+      {
+        "name": "type:OSINT"
+      },
+      {
+        "name": "mitre-attack:T0812"
+      },
+      {
+        "name": "mitre-attack:T0814"
+      },
+      {
+        "name": "mitre-attack:T0822"
+      },
+      {
+        "name": "mitre-attack:T0831"
+      },
+      {
+        "name": "mitre-attack:T0846"
+      },
+      {
+        "name": "mitre-attack:T0855"
+      },
+      {
+        "name": "mitre-attack:T0886"
+      },
+      {
+        "name": "mitre-attack:T0888"
+      },
+      {
+        "name": "mitre-attack:T1005"
+      },
+      {
+        "name": "mitre-attack:T1016"
+      },
+      {
+        "name": "mitre-attack:T1021.001"
+      },
+      {
+        "name": "mitre-attack:T1021.004"
+      },
+      {
+        "name": "mitre-attack:T1021.005"
+      },
+      {
+        "name": "mitre-attack:T1027.002"
+      },
+      {
+        "name": "mitre-attack:T1027.006"
+      },
+      {
+        "name": "mitre-attack:T1027.013"
+      },
+      {
+        "name": "mitre-attack:T1036.004"
+      },
+      {
+        "name": "mitre-attack:T1036.005"
+      },
+      {
+        "name": "mitre-attack:T1037.004"
+      },
+      {
+        "name": "mitre-attack:T1046"
+      },
+      {
+        "name": "mitre-attack:T1048.003"
+      },
+      {
+        "name": "mitre-attack:T1053.003"
+      },
+      {
+        "name": "mitre-attack:T1055.012"
+      },
+      {
+        "name": "mitre-attack:T1056.003"
+      },
+      {
+        "name": "mitre-attack:T1057"
+      },
+      {
+        "name": "mitre-attack:T1059.001"
+      },
+      {
+        "name": "mitre-attack:T1059.004"
+      },
+      {
+        "name": "mitre-attack:T1059.005"
+      },
+      {
+        "name": "mitre-attack:T1059.006"
+      },
+      {
+        "name": "mitre-attack:T1059.007"
+      },
+      {
+        "name": "mitre-attack:T1070.004"
+      },
+      {
+        "name": "mitre-attack:T1071.001"
+      },
+      {
+        "name": "mitre-attack:T1071.002"
+      },
+      {
+        "name": "mitre-attack:T1078"
+      },
+      {
+        "name": "mitre-attack:T1082"
+      },
+      {
+        "name": "mitre-attack:T1083"
+      },
+      {
+        "name": "mitre-attack:T1090"
+      },
+      {
+        "name": "mitre-attack:T1098"
+      },
+      {
+        "name": "mitre-attack:T1098.004"
+      },
+      {
+        "name": "mitre-attack:T1102"
+      },
+      {
+        "name": "mitre-attack:T1102.002"
+      },
+      {
+        "name": "mitre-attack:T1105"
+      },
+      {
+        "name": "mitre-attack:T1110.001"
+      },
+      {
+        "name": "mitre-attack:T1110.003"
+      },
+      {
+        "name": "mitre-attack:T1111"
+      },
+      {
+        "name": "mitre-attack:T1113"
+      },
+      {
+        "name": "mitre-attack:T1133"
+      },
+      {
+        "name": "mitre-attack:T1136.001"
+      },
+      {
+        "name": "mitre-attack:T1140"
+      },
+      {
+        "name": "mitre-attack:T1190"
+      },
+      {
+        "name": "mitre-attack:T1203"
+      },
+      {
+        "name": "mitre-attack:T1204.001"
+      },
+      {
+        "name": "mitre-attack:T1204.002"
+      },
+      {
+        "name": "mitre-attack:T1210"
+      },
+      {
+        "name": "mitre-attack:T1218.007"
+      },
+      {
+        "name": "mitre-attack:T1222.002"
+      },
+      {
+        "name": "mitre-attack:T1496"
+      },
+      {
+        "name": "mitre-attack:T1497.001"
+      },
+      {
+        "name": "mitre-attack:T1498"
+      },
+      {
+        "name": "mitre-attack:T1499"
+      },
+      {
+        "name": "mitre-attack:T1531"
+      },
+      {
+        "name": "mitre-attack:T1539"
+      },
+      {
+        "name": "mitre-attack:T1548.003"
+      },
+      {
+        "name": "mitre-attack:T1552.001"
+      },
+      {
+        "name": "mitre-attack:T1552.005"
+      },
+      {
+        "name": "mitre-attack:T1553.005"
+      },
+      {
+        "name": "mitre-attack:T1555.003"
+      },
+      {
+        "name": "mitre-attack:T1557"
+      },
+      {
+        "name": "mitre-attack:T1562.001"
+      },
+      {
+        "name": "mitre-attack:T1566.001"
+      },
+      {
+        "name": "mitre-attack:T1566.002"
+      },
+      {
+        "name": "mitre-attack:T1566.003"
+      },
+      {
+        "name": "mitre-attack:T1567"
+      },
+      {
+        "name": "mitre-attack:T1570"
+      },
+      {
+        "name": "mitre-attack:T1572"
+      },
+      {
+        "name": "mitre-attack:T1574.002"
+      },
+      {
+        "name": "mitre-attack:T1580"
+      },
+      {
+        "name": "mitre-attack:T1583.001"
+      },
+      {
+        "name": "mitre-attack:T1583.006"
+      },
+      {
+        "name": "mitre-attack:T1584.001"
+      },
+      {
+        "name": "mitre-attack:T1584.004"
+      },
+      {
+        "name": "mitre-attack:T1585.002"
+      },
+      {
+        "name": "mitre-attack:T1586.002"
+      },
+      {
+        "name": "mitre-attack:T1595.002"
+      },
+      {
+        "name": "mitre-attack:T1598.003"
+      },
+      {
+        "name": "mitre-attack:T1608.005"
+      },
+      {
+        "name": "mitre-attack:T1610"
+      },
+      {
+        "name": "mitre-attack:T1611"
+      },
+      {
+        "name": "mitre-attack:T1620"
+      },
+      {
+        "name": "mitre-attack:T1656"
+      },
+      {
+        "name": "label:honeypot"
+      },
+      {
+        "name": "label:threat-intelligence"
+      },
+      {
+        "name": "label:monthly-report"
+      },
+      {
+        "name": "label:phishing"
+      },
+      {
+        "name": "label:ics"
+      }
+    ]
+  }
+}

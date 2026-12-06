@@ -6,6 +6,55 @@ Public threat intelligence reports and indicators of compromise (IOCs) from real
 
 ## Reports
 
+### 2026-12-03 — Honeypot Fleet: Monthly Threat Report, November 2026
+
+Our distributed honeypot sensors (Germany, the United States, Russia) and a separate industrial (ICS/OT) decoy imitating an energy facility recorded 763,165 SSH sessions in November 2026 — −25.4% per day on October, but about −1% per sensor-day once collection gaps and a one-off October brute-force source are accounted for; across the attack events of six services the flow fell 14.5% per day to 2.22 million. The headline is a shift in delivery channels: October's self-propagating IoT loaders vanished, the main drop-zone host of the previous three months delivered no file and its address block was withdrawn from routing, and malware downloads fell 62% per day — while exposed Docker APIs became the distribution channel for a self-written Go DDoS bot with a decoy C2 for sandboxes. The second storyline is hunting for self-hosted and AI infrastructure: GPU and container-escape checks, `.env` harvesting, ≈618,000 PostgreSQL login attempts in a single day against Supabase, Coolify and n8n roles, file reads and SSRF through Ollama model functions, and mass "uncensoredness" testing of exposed LLM servers. On the industrial decoy VNC remains the only real entry vector — seven successful logins, six automated "screenshot and leave" runs and one manual operator who for the first time used the keyboard and clipboard, with no effect on the emulated process and no external control commands for the sixth month running. In phishing against the mailboxes we monitor, malware in email grew fourfold, with loaders hiding inside legitimate runtimes, and sextortion returned.
+
+**Key findings:**
+- Exposed Docker APIs replaced IoT loaders as the bot-distribution channel: a self-written Go bot (DDoS and remote shell, decoy C2 shown inside sandboxes) is deployed through privileged containers with the host root and copies itself to the host under a kernel-thread name; Nodestop and VPSVAULT returned, ten new Monero wallets appeared and none of October's was seen; Docker events +38.5% per day
+- Kubelet command-execution attempts rose from 3 to 97; a notable part came through rotating residential proxies — each request from a new home address
+- Hunting for self-hosted and AI infrastructure: one operator checked GPUs, container escape and Ollama model create/copy functions for file reads and SSRF; another searched for `.env` files and made ≈618,000 PostgreSQL login attempts in one day against Supabase, Coolify and n8n roles
+- The LLM decoy (Ollama) received 3.6x more events per day; ≈74% is constant status polling by two clients, the rest is "uncensoredness" testing (≈25,000 requests), jailbreak templates, hijacking of cloud-model access at the owner's expense and a cron job with a miner written through a model name
+- SSH brute force concentrates on a few hosting farms with their own client fingerprints: one operator gave 37.8% of SSH activity weight, a new farm of ≈390 addresses shares a single HASSH
+- Captured servers are turned into nodes of proxy and scraping farms
+- ICS/OT decoy: ≈1.46 million VNC login attempts (−44% per day), 43.6% from one reusable-hosting cluster in ten days; seven successful logins, six automated "screenshot and leave" runs whose addresses now return and re-run the dictionary; one manual operator used the keyboard and clipboard for the first time; zero IEC-104 control commands for the sixth consecutive month
+- Malware: 296 hashes, 204 of them partial SMB copies of one WannaCry DLL; 92 non-WannaCry samples (−52% per day); a new Mirai brand `titanjr` unknown to public repositories on the day of capture, a Go flooder undetected by signature engines, Hupigon on the SMB decoy; 99.4% of SMB downloads on one node come from a single infected subscriber
+- Phishing: malware in email grew fourfold (16 messages in five lines — AgentTesla, XWorm, Remcos, a Cassandra-crypted RFQ payload, an MSI launching LuaJIT); sextortion returned (0 → 14); credential phishing stayed level (32 vs 34) with new lines — SMS-code theft posing as an accounting service with exfiltration to Telegram, landings auto-replaced within 45 seconds, American Express clones, AI-vendor billing lures
+- Correction to prior reporting: the October count of unique ELF samples is overstated by roughly a quarter — interrupted HTTP downloads and SFTP upload chunks produce hashes that do not exist in the wild
+
+**Documents:**
+- [Incident Report (English, TLP:CLEAR)](reports/2026-12-03-honeypot-monthly-november/Incident_Report_2026-12-03_EN.pdf)
+- [Отчёт об инциденте (Russian, TLP:CLEAR)](reports/2026-12-03-honeypot-monthly-november/Incident_Report_2026-12-03_RU.pdf)
+- [IOCs (STIX 2.1)](reports/2026-12-03-honeypot-monthly-november/iocs.stix2.json)
+- [IOCs (MISP JSON)](reports/2026-12-03-honeypot-monthly-november/iocs.misp.json)
+
+**IOCs:**
+
+| Type | Value |
+|------|-------|
+| IP (RedTail C2) | `217[.]60[.]102[.]5` |
+| IP (Mirai/Gafgyt drop zones) | `160[.]119[.]66[.]206`, `185[.]93[.]89[.]72`, `85[.]88[.]6[.]50` (titanjr), `169[.]128[.]70[.]53`, `172[.]104[.]55[.]229`, `181[.]214[.]147[.]65`, `194[.]147[.]58[.]39` (Go flooder), `37[.]221[.]79[.]4`, `78[.]154[.]103[.]13`, `66[.]78[.]40[.]161`, `2[.]27[.]154[.]146`, `45[.]86[.]68[.]34`, `137[.]175[.]75[.]11` |
+| URL (droppers) | `hxxps://217[.]60[.]102[.]5/sh`, `hxxp://160[.]119[.]66[.]206/bins/kla[.]sh`, `hxxp://85[.]88[.]6[.]50/huhu/titanjr[.]x86_32`, `hxxp://169[.]128[.]70[.]53:8000/bot_x86_64_c`, `hxxp://172[.]104[.]55[.]229/cat[.]sh`, `hxxp://194[.]147[.]58[.]39:8123/bot_x86_64` |
+| IP (SSH brute force) | `109[.]160[.]32[.]165`, `109[.]160[.]32[.]176`, `109[.]160[.]32[.]137`, `109[.]160[.]32[.]109` (AS198364), `45[.]135[.]141[.]0/24`, `45[.]135[.]142[.]0/24` (AS198798) |
+| HASSH (SSH brute-force tools) | `bf7dbf67fa9b26ee9f9deb99c49320ba`, `01ca35584ad5a1b66cf6a9846b5b2821` |
+| IP (infrastructure hunting operators) | `103[.]39[.]108[.]200`, `172[.]96[.]160[.]134` |
+| IP (Docker / kubelet loaders and miners) | `108[.]165[.]95[.]10` (Nodestop), `45[.]198[.]224[.]164` (VPSVAULT), `13[.]140[.]176[.]128`, `2[.]57[.]122[.]176`, `45[.]9[.]148[.]86`, `77[.]239[.]124[.]124`, `118[.]195[.]196[.]96`, `176[.]65[.]144[.]200`, `202[.]61[.]157[.]157` |
+| Domain (Docker loaders) | `node-status-sync[.]net`, `exportrelay[.]net`, `cdn[.]876553[.]xyz`, `123872[.]xyz` |
+| Monero wallet (miners) | `88tmvbQesCpXsR2G6mSeashV453PWJ5EQDWm2mLfGQMW8g4t1Zdm3A1LdVWtt1dRqgGNqjFAiUgP8MN1GdZx33kK5bcNDnC`, `89DAyqEcYFseDteEHrwbYP6MR19z79UmLZqZoJpUW6Cg3GK9M43TVRsXE8HP3q4JewcaEVdYpgB5q4BwL8qKwf2e4WNbVb1` — three more in the dumps |
+| IP (ICS decoy: successful VNC logins) | `201[.]79[.]140[.]45`, `165[.]245[.]160[.]143` (DigitalOcean) |
+| SHA256 (malware) | `e27c2143dbc75d79a0690f4f01f9652d8ba3f44eeee9fb225dde6d8644d56905` (titanjr), `7609eaa29fe7ecdc23e309407c0ea7893081da7e6eeb6ab836e85467377a16dc` (Go flooder), `c302978da2e06096d88ee757aeb8784015b4e041c500ff6c944516d0d5704f3b` (Hupigon), `fc9dbd6ae68757b53581100927f2a6f7c54a8bfaa783191764490a9b05880318` (Conficker) — full list in the dumps |
+| IP (phishing infrastructure) | `179[.]43[.]151[.]136`, `141[.]255[.]165[.]108`, `179[.]43[.]178[.]95`, `160[.]119[.]71[.]102`, `160[.]119[.]71[.]58`, `45[.]9[.]168[.]238`, `45[.]9[.]168[.]251`, `185[.]132[.]177[.]8`, `185[.]132[.]177[.]45`, `185[.]132[.]177[.]81`, `91[.]188[.]254[.]51`, `91[.]188[.]254[.]14`, `85[.]155[.]15[.]129`, `103[.]77[.]214[.]238`, `43[.]228[.]157[.]174`, `43[.]228[.]157[.]41` |
+| IP (email malware C2) | `155[.]103[.]71[.]166` (XWorm, port 2525), `194[.]116[.]236[.]41` (Remcos, port 2404) |
+| Domain (phishing infrastructure) | `docusnview[.]com`, `amdbn[.]com`, `qbookvb[.]com`, `ohiocommunitycolleges[.]com`, `collegeofdallas[.]com`, `corporation-anthropic[.]help`, `corporation-anthropic[.]com`, `turnmaps[.]com`, `livemala[.]com`, `epvsn[.]com`, `documentcrewllc[.]vu`, `meta-support-cont[.]com`, `verified-blue-badge[.]com`, `sky-sun[.]lol` |
+| Domain (email malware C2) | `foodchopson[.]com` (AgentTesla FTP), `ikukuomaproject[.]com`, `ikukuomaproject1[.]com`, `ikukuomaproject2[.]com` (Remcos) |
+| SHA256 (phishing attachments) | `288aa86cabee534331fbc449fdf1e053a1e770bbe17052287ad8de044a9e33b3` (AgentTesla JS), `881a480557ccaea7c34dc5cf22de9a04ca2f9b6d3888e500b3f0f388fe8b187e` (XWorm), `2a6a464d51049914ef69839ef9fc21c02bae93319fa4f4174d87f9370c9bd491` (Remcos), `7fc928541732c566f10985e64d830030aedb3e527bb93b7a39186cb6e31cb38e` (MSI → LuaJIT) — kit hashes in the dumps |
+
+*Subscriber hosts, residential proxies, cloud executors, VPN exits, hijacked mailboxes, compromised websites and shared platforms are deliberately excluded — they are victims or shared infrastructure, not attacker-owned. Infrastructure of cases still under investigation, and anything that would reveal the location, architecture or composition of our own sensors, is withheld.*
+
+**MITRE ATT&CK:** T1110.001, T1110.003, T1078, T1021.004, T1021.005, T1133, T1059.004, T1059.006, T1105, T1190, T1210, T1610, T1611, T1053.003, T1098.004, T1531, T1036.004, T1036.005, T1562.001, T1497.001, T1027.002, T1552.001, T1552.005, T1082, T1083, T1090, T1090.003, T1572, T1071.001, T1496, T1498, T1499, T1566.001, T1566.002, T1598.003, T1204.002, T1574.002, T1218.007, T1620, T1557, T1539, T1111, T1583.001, T0822, T0812, T0886, T0846, T0888
+
+---
+
 ### 2026-11-22 — Telegram Account Takeover Lure "Vote in a Children's Drawing Contest" Served from Hijacked DNS Zones
 
 A private Telegram message from a compromised account asked the recipient to "click" for a child in an international children's drawing contest ("Peaceful Dreams", earlier "Colours of Hope"). The link led to a cloaking front redirector hosted on a subdomain of a third-party domain whose dangling DNS delegation had been hijacked; visitors who pass the filter are sent to a landing gallery behind Cloudflare with a one-time "vote" link. The vote page is an obfuscated fork of the Telegram Web client: the victim's own browser performs a genuine Telegram login while presenting itself as Telegram Desktop, and the phone number and code-request result are posted to the landing origin. Landings on the same origin address are visible in public scan archives since February 2026. (Revision 2, 22 November 2026: credential-collection step observed; current landing and origin address added; campaign start moved to February 2026.)
