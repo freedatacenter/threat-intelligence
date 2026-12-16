@@ -1,0 +1,1093 @@
+{
+  "Event": {
+    "uuid": "fbe8bd70-c1b5-5fb1-a252-4387cd5e3977",
+    "info": "[TLP:CLEAR] \"Russian Post\" Emails with a Personalised PDF: a Platform for Phone Fraud Crews",
+    "date": "2026-12-16",
+    "timestamp": "1797379200",
+    "publish_timestamp": "1797379200",
+    "threat_level_id": "2",
+    "distribution": "3",
+    "analysis": "2",
+    "Attribute": [
+      {
+        "uuid": "5dbef8a6-ac08-572f-8d11-115703a28469",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "2.27.168.8",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 45291; Личный кабинет МФЦ — Безопасность учётной записи",
+        "distribution": "5"
+      },
+      {
+        "uuid": "91378a45-5548-51be-8b50-aa60d9ed0b08",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "2.27.168.54",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 443; Внимание: аккаунт Госуслуг взломан",
+        "distribution": "5"
+      },
+      {
+        "uuid": "f684014e-3fbe-5daa-87e6-c0756f503361",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "2.27.168.60",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 443; Личный кабинет МФЦ — Безопасность учётной записи",
+        "distribution": "5"
+      },
+      {
+        "uuid": "3aa2219b-0670-50c2-bb7c-e272b45efb5e",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "2.27.168.97",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 443; Внимание: аккаунт Госуслуг взломан",
+        "distribution": "5"
+      },
+      {
+        "uuid": "52b98ae5-7821-5592-af3e-4fb0ec4cf1c3",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "2.27.168.100",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 45291; Личный кабинет — Безопасность учётной записи",
+        "distribution": "5"
+      },
+      {
+        "uuid": "e221de8e-25b9-5599-a53e-547946525f8f",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "2.27.168.118",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 45291; Личный кабинет МФЦ — Безопасность учётной записи",
+        "distribution": "5"
+      },
+      {
+        "uuid": "2b44f355-96b9-5ce6-b002-3f7fc04fefff",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "2.27.168.124",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 45291; Личный кабинет МФЦ — Безопасность учётной записи",
+        "distribution": "5"
+      },
+      {
+        "uuid": "ee068196-f3ff-50d0-9a57-8163029fd084",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "2.27.168.142",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 443/5000; Внимание: аккаунт Госуслуг взломан",
+        "distribution": "5"
+      },
+      {
+        "uuid": "6c089fa1-c8c2-51d9-bd18-8a9923ae27ec",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "2.27.168.147",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 443; Внимание: аккаунт Госуслуг взломан",
+        "distribution": "5"
+      },
+      {
+        "uuid": "c5b47dd8-7d34-5b5a-905f-519f8950c73f",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "37.16.75.179",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 29603; Госуслуги — уведомление",
+        "distribution": "5"
+      },
+      {
+        "uuid": "70032215-ab1a-5877-b9e2-a07715af123f",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "37.16.75.181",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 29603; Госуслуги — уведомление",
+        "distribution": "5"
+      },
+      {
+        "uuid": "0eace420-6461-5704-b903-57f92c024595",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "37.16.75.185",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 29603; Госуслуги — уведомление",
+        "distribution": "5"
+      },
+      {
+        "uuid": "3ffe842e-0484-5a21-a51c-830710eb6005",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "45.86.62.212",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 443; Обнаружен несанкционированный вход",
+        "distribution": "5"
+      },
+      {
+        "uuid": "b9beea73-c47e-5845-ae1b-2e605334108f",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "45.88.104.144",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 8000; Экстренное уведомление",
+        "distribution": "5"
+      },
+      {
+        "uuid": "b32e35b8-b798-59bd-ac56-d7929a1c49c5",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "45.88.104.177",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 8000; Экстренное уведомление",
+        "distribution": "5"
+      },
+      {
+        "uuid": "2758e7b7-0237-5a7f-a0b4-59d68288bf53",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "45.88.104.199",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 8000; Экстренное уведомление",
+        "distribution": "5"
+      },
+      {
+        "uuid": "63e35d30-c9c8-5a4d-81cd-540293a9c5e2",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "45.88.104.236",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 8000; Экстренное уведомление",
+        "distribution": "5"
+      },
+      {
+        "uuid": "37793eda-de6e-5dd9-b7b0-51966c09ac41",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "45.88.104.252",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 8000; Экстренное уведомление",
+        "distribution": "5"
+      },
+      {
+        "uuid": "f7489309-c3d5-5a0a-ad31-3d5350d02b01",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "80.85.141.126",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 443; Экстренное уведомление",
+        "distribution": "5"
+      },
+      {
+        "uuid": "8ea2bd02-4b7b-590c-a9e0-a2560c34f326",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "80.85.141.166",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 443; Экстренное уведомление",
+        "distribution": "5"
+      },
+      {
+        "uuid": "f094f647-ed32-5ace-a96b-ef32b9ba07de",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "85.11.181.0",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 45291; Личный кабинет — Безопасность учётной записи",
+        "distribution": "5"
+      },
+      {
+        "uuid": "82a22fb9-7440-5fce-830a-588cd670ecf1",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "85.11.181.2",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 443/5000; Внимание: аккаунт Госуслуг взломан",
+        "distribution": "5"
+      },
+      {
+        "uuid": "4ba5eceb-cf5a-5b23-a389-7fd72c9175b1",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "85.11.181.9",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 443; Внимание: аккаунт Госуслуг взломан",
+        "distribution": "5"
+      },
+      {
+        "uuid": "213c4ced-4b7c-5a4d-9cdf-cc7bd7fec107",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "85.11.181.10",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 443; Внимание: аккаунт Госуслуг взломан",
+        "distribution": "5"
+      },
+      {
+        "uuid": "e4b88e72-7414-57c9-8b20-96fe693292a6",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "85.239.146.68",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 42912; Внимание: аккаунт Госуслуг взломан",
+        "distribution": "5"
+      },
+      {
+        "uuid": "477b42f3-2090-5b27-9b5f-bc5283a497a7",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "91.92.43.234",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 5000; Внимание: аккаунт Госуслуг взломан",
+        "distribution": "5"
+      },
+      {
+        "uuid": "e9952297-14ec-5b44-b07d-c6d3c07e11be",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "93.152.212.194",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 443; Внимание: аккаунт Госуслуг взломан",
+        "distribution": "5"
+      },
+      {
+        "uuid": "f544e174-5c26-53ce-908f-08256e85d342",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "93.152.213.29",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 443/5000; Внимание: аккаунт Госуслуг взломан",
+        "distribution": "5"
+      },
+      {
+        "uuid": "df8784aa-8364-56b5-91ea-16e1eacfa46b",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "93.152.215.157",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 443; Внимание: аккаунт Госуслуг взломан",
+        "distribution": "5"
+      },
+      {
+        "uuid": "0e704753-25cc-590b-ae21-3f885909d6ef",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "94.26.41.148",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 443; Внимание: аккаунт Госуслуг взломан",
+        "distribution": "5"
+      },
+      {
+        "uuid": "f69fe515-fdcc-518f-9216-f5f299b9b380",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "94.156.33.183",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 29603; Мос.ру — уведомление",
+        "distribution": "5"
+      },
+      {
+        "uuid": "abbbe133-62a6-53d7-a1c3-2ad0081d947e",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "94.156.33.226",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 29603; Госуслуги — уведомление",
+        "distribution": "5"
+      },
+      {
+        "uuid": "ffd10244-f31f-5532-8e8d-491f58e14c27",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "94.156.33.245",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 44718; Госуслуги — уведомление",
+        "distribution": "5"
+      },
+      {
+        "uuid": "c52cdd2a-5ab5-551d-8ec9-e8b16cc632b9",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "96.62.103.23",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 443/5000; Внимание: аккаунт Госуслуг взломан",
+        "distribution": "5"
+      },
+      {
+        "uuid": "b1852a6d-54f4-539d-aa09-8b266fc23306",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "96.62.103.27",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 5000; Уведомление безопасности",
+        "distribution": "5"
+      },
+      {
+        "uuid": "3389d8a5-9416-57ef-a9eb-ce59e92c6ac6",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "96.62.103.48",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 443; Внимание: аккаунт Госуслуг взломан",
+        "distribution": "5"
+      },
+      {
+        "uuid": "6f5694a7-0676-5072-bb92-f7aea4463202",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "145.63.146.3",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 443; Экстренное уведомление",
+        "distribution": "5"
+      },
+      {
+        "uuid": "75e1ec56-3a28-54c8-830e-5e5c190e3144",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "156.9.126.204",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 443; Внимание: аккаунт Госуслуг взломан",
+        "distribution": "5"
+      },
+      {
+        "uuid": "1891346b-691b-5930-8ab3-274d5ad62040",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "156.9.126.241",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 443/5000; Уведомление безопасности",
+        "distribution": "5"
+      },
+      {
+        "uuid": "d13b5922-de2b-5419-b8b3-1f881ffd878f",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "156.9.126.242",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 45291; Личный кабинет — Безопасность учётной записи",
+        "distribution": "5"
+      },
+      {
+        "uuid": "6c0eff2c-4cef-5c75-9e86-56128e364216",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "156.9.126.243",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 443; Личный кабинет МФЦ — Мои документы",
+        "distribution": "5"
+      },
+      {
+        "uuid": "65833445-1bb9-57dd-bb5f-1d60bd2163df",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "185.80.234.22",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 8000; Экстренное уведомление",
+        "distribution": "5"
+      },
+      {
+        "uuid": "fab71ac3-814d-5b78-8db9-9dc1a10bbda3",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "185.80.234.146",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 8000; Экстренное уведомление",
+        "distribution": "5"
+      },
+      {
+        "uuid": "aca0138d-1125-5f2f-8dc7-90fd1f6914a5",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "185.80.234.220",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 8000; Экстренное уведомление",
+        "distribution": "5"
+      },
+      {
+        "uuid": "2e6e1c9c-b5eb-5308-971e-7928ce3b2e8d",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "185.80.234.239",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 8000; Экстренное уведомление",
+        "distribution": "5"
+      },
+      {
+        "uuid": "4ca96e4a-e15a-5beb-90a3-4738b9e111fb",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "185.100.85.39",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 29603; Госуслуги — уведомление",
+        "distribution": "5"
+      },
+      {
+        "uuid": "0d1d3708-19c8-5b5b-976b-7cfec85d1425",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "194.76.227.237",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 443; Срочное предупреждение — Госуслуги",
+        "distribution": "5"
+      },
+      {
+        "uuid": "894916ac-49bf-525d-82bd-88c470ab9db3",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "212.162.153.117",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 8000; Экстренное уведомление",
+        "distribution": "5"
+      },
+      {
+        "uuid": "87e02356-7b6f-52a2-be14-0b40dc410bf5",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "212.162.153.121",
+        "to_ids": true,
+        "comment": "Kit node observed 2026-12-16, ports 8000; Экстренное уведомление",
+        "distribution": "5"
+      },
+      {
+        "uuid": "90054776-c5ba-5608-a4c0-1c31177d16b7",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "89.124.108.213",
+        "to_ids": true,
+        "comment": "Host of the voice-call gateway / STUN-TURN domains (VDSINA)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "85a374b7-4aa1-5864-9873-f1bd32d4f04c",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "144.124.250.217",
+        "to_ids": true,
+        "comment": "Host of the voice-call gateway / STUN-TURN domains (VDSINA)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "9270f58e-ea9f-5299-866b-164b297608f5",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "1-fsldfjksljfs.site",
+        "to_ids": true,
+        "comment": "Line C lure domain (court notice / subscription renewal)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "52db4cc1-8d56-5d84-8e96-aebdfeb356b0",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "ayandohs.help",
+        "to_ids": true,
+        "comment": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+        "distribution": "5"
+      },
+      {
+        "uuid": "e2a1f546-0ca5-5008-a608-f448ad1cbf95",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "briyan.info",
+        "to_ids": true,
+        "comment": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+        "distribution": "5"
+      },
+      {
+        "uuid": "f7196999-bc3a-5e23-b421-8005d7eec37b",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "donyandon.info",
+        "to_ids": true,
+        "comment": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+        "distribution": "5"
+      },
+      {
+        "uuid": "020c5111-2809-585d-87cb-ef556ed7c082",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "fanyan.info",
+        "to_ids": true,
+        "comment": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+        "distribution": "5"
+      },
+      {
+        "uuid": "3091f521-36a9-51bc-a0fd-869fb45d8ae9",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "fivetrenodhsaoookd.com.de",
+        "to_ids": true,
+        "comment": "Line C lure domain (court notice / subscription renewal)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "69689b07-e0f1-5a32-b41d-a5d7b723b2b7",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "helpmeyand.help",
+        "to_ids": true,
+        "comment": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+        "distribution": "5"
+      },
+      {
+        "uuid": "13a509e1-e0a3-5d12-aed3-8f409c19c0f9",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "helpmeyandex.click",
+        "to_ids": true,
+        "comment": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+        "distribution": "5"
+      },
+      {
+        "uuid": "3d72c0f2-b681-5a8c-949d-6ea673fb9843",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "helpyandx.info",
+        "to_ids": true,
+        "comment": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+        "distribution": "5"
+      },
+      {
+        "uuid": "370679d5-ac04-5e13-b28a-22665376b358",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "henya.info",
+        "to_ids": true,
+        "comment": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+        "distribution": "5"
+      },
+      {
+        "uuid": "cad045ca-36f1-5855-ba8f-0f1c3c806ff1",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "kufdhskfdghkahgkjsfdhghfdslkghslkd.com",
+        "to_ids": true,
+        "comment": "Line C lure domain (court notice / subscription renewal)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "ee007ab0-df73-5003-b22f-efa0a0608029",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "mackenzi.info",
+        "to_ids": true,
+        "comment": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+        "distribution": "5"
+      },
+      {
+        "uuid": "03b4f736-ed4e-54cf-9d1d-fb5f33da8a43",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "mamayan.info",
+        "to_ids": true,
+        "comment": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+        "distribution": "5"
+      },
+      {
+        "uuid": "27b6b2c6-f997-5fd0-a8f4-cb0c709a6525",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "matayaka.info",
+        "to_ids": true,
+        "comment": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+        "distribution": "5"
+      },
+      {
+        "uuid": "8bebd538-42fc-5422-bf24-8e0d172038ec",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "media-link-node.net",
+        "to_ids": true,
+        "comment": "STUN/TURN server of the in-browser voice call",
+        "distribution": "5"
+      },
+      {
+        "uuid": "3d42a407-ce40-54fd-8c67-226e3ade1bcb",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "net-sys-node.net",
+        "to_ids": true,
+        "comment": "WebSocket gateway of the in-browser voice call (wss://.../ws/client/)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "13d6a3aa-ac60-5e22-8fba-6c6e93d2575e",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "premiumyan.info",
+        "to_ids": true,
+        "comment": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+        "distribution": "5"
+      },
+      {
+        "uuid": "402ac36b-8f38-5ab3-943c-9d7cb1d930f9",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "proplans.help",
+        "to_ids": true,
+        "comment": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+        "distribution": "5"
+      },
+      {
+        "uuid": "87eecdd1-401a-5f6b-aa1c-e3f668fa462e",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "proyand.help",
+        "to_ids": true,
+        "comment": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+        "distribution": "5"
+      },
+      {
+        "uuid": "ed52b207-1bbd-5299-a707-c15771f702e4",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "revyan.help",
+        "to_ids": true,
+        "comment": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+        "distribution": "5"
+      },
+      {
+        "uuid": "56b4b65e-f614-5262-ba49-68941eb99a7b",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "rospisyan.info",
+        "to_ids": true,
+        "comment": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+        "distribution": "5"
+      },
+      {
+        "uuid": "507acebe-6425-538f-a707-2e1f6d9d00f5",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "sudoviy.ru",
+        "to_ids": true,
+        "comment": "Registered 2026-12-16 (REG.RU), resolves to kit node 85.11.181.10; probably prepared for the court-notice lure, not yet seen in mailings",
+        "distribution": "5"
+      },
+      {
+        "uuid": "427014f5-9ebf-58ed-af29-27757635de89",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "ya3yan.info",
+        "to_ids": true,
+        "comment": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+        "distribution": "5"
+      },
+      {
+        "uuid": "5a3a02d6-901f-52f6-90bd-1ced37b00bb5",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "yanda.center",
+        "to_ids": true,
+        "comment": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+        "distribution": "5"
+      },
+      {
+        "uuid": "c62201c7-8f3e-582b-9bbf-9eee301280f0",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "yandexhelp.click",
+        "to_ids": true,
+        "comment": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+        "distribution": "5"
+      },
+      {
+        "uuid": "22f6383f-613b-5b42-a201-f5977bff5a25",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "yandyan.info",
+        "to_ids": true,
+        "comment": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+        "distribution": "5"
+      },
+      {
+        "uuid": "e4f537c0-473b-57cb-bc10-8b72d6cefa84",
+        "type": "domain",
+        "category": "Network activity",
+        "value": "yanpod.info",
+        "to_ids": true,
+        "comment": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+        "distribution": "5"
+      },
+      {
+        "uuid": "d81ccaf4-1944-50bd-92f9-6c52da882d54",
+        "type": "text",
+        "category": "Other",
+        "value": "+74950193236",
+        "to_ids": false,
+        "comment": "Context, fake \"hotline\" phone number shown on kit final pages, on 4 live node(s) on 2026-12-16; not a detection indicator for network controls",
+        "distribution": "5"
+      },
+      {
+        "uuid": "dc85f463-845d-5d65-bece-e64c1e2a440b",
+        "type": "text",
+        "category": "Other",
+        "value": "+74950656567",
+        "to_ids": false,
+        "comment": "Context, fake \"hotline\" phone number shown on kit final pages, on 4 live node(s) on 2026-12-16; not a detection indicator for network controls",
+        "distribution": "5"
+      },
+      {
+        "uuid": "3e0b9449-1d8c-5a61-a493-84c83e13d349",
+        "type": "text",
+        "category": "Other",
+        "value": "+74950855560",
+        "to_ids": false,
+        "comment": "Context, fake \"hotline\" phone number shown on kit final pages, on 12 live node(s) on 2026-12-16; not a detection indicator for network controls",
+        "distribution": "5"
+      },
+      {
+        "uuid": "1bbb6414-ac4f-58e4-b14d-5325d6d213f2",
+        "type": "text",
+        "category": "Other",
+        "value": "+74951090959",
+        "to_ids": false,
+        "comment": "Context, fake \"hotline\" phone number shown on kit final pages, on 1 live node(s) on 2026-12-16; not a detection indicator for network controls",
+        "distribution": "5"
+      },
+      {
+        "uuid": "ff8ea737-eacb-528c-b47f-b4ceeacef3b5",
+        "type": "text",
+        "category": "Other",
+        "value": "+74951351871",
+        "to_ids": false,
+        "comment": "Context, fake \"hotline\" phone number shown on kit final pages, on 12 live node(s) on 2026-12-16; not a detection indicator for network controls",
+        "distribution": "5"
+      },
+      {
+        "uuid": "2ccd30cf-fa22-5080-8583-6d02f4b2a6d6",
+        "type": "text",
+        "category": "Other",
+        "value": "+74951795964",
+        "to_ids": false,
+        "comment": "Context, fake \"hotline\" phone number shown on kit final pages, on 1 live node(s) on 2026-12-16; not a detection indicator for network controls",
+        "distribution": "5"
+      },
+      {
+        "uuid": "257dad2c-694c-5a0e-a303-f84c174ddf61",
+        "type": "text",
+        "category": "Other",
+        "value": "+74951855695",
+        "to_ids": false,
+        "comment": "Context, fake \"hotline\" phone number shown on kit final pages, on 7 live node(s) on 2026-12-16; not a detection indicator for network controls",
+        "distribution": "5"
+      },
+      {
+        "uuid": "733131ac-2803-56e7-9fac-cd94effecf62",
+        "type": "text",
+        "category": "Other",
+        "value": "+74951855935",
+        "to_ids": false,
+        "comment": "Context, fake \"hotline\" phone number shown on kit final pages, on 7 live node(s) on 2026-12-16; not a detection indicator for network controls",
+        "distribution": "5"
+      },
+      {
+        "uuid": "731a5381-6ad2-5352-8fce-3ebc07e9c95f",
+        "type": "text",
+        "category": "Other",
+        "value": "+74952293043",
+        "to_ids": false,
+        "comment": "Context, fake \"hotline\" phone number shown on kit final pages, on 4 live node(s) on 2026-12-16; not a detection indicator for network controls",
+        "distribution": "5"
+      },
+      {
+        "uuid": "f64579aa-92e1-50e2-a3eb-63b227d09b78",
+        "type": "text",
+        "category": "Other",
+        "value": "+74952294457",
+        "to_ids": false,
+        "comment": "Context, fake \"hotline\" phone number shown on kit final pages, on 1 live node(s) on 2026-12-16; not a detection indicator for network controls",
+        "distribution": "5"
+      },
+      {
+        "uuid": "1bc1e054-1c33-5651-8310-115b5149b521",
+        "type": "text",
+        "category": "Other",
+        "value": "+74952412430",
+        "to_ids": false,
+        "comment": "Context, fake \"hotline\" phone number shown on kit final pages, on 1 live node(s) on 2026-12-16; not a detection indicator for network controls",
+        "distribution": "5"
+      },
+      {
+        "uuid": "383bee9b-9c49-5c00-b1de-4e3f51486959",
+        "type": "text",
+        "category": "Other",
+        "value": "+74952609772",
+        "to_ids": false,
+        "comment": "Context, fake \"hotline\" phone number shown on kit final pages, on 4 live node(s) on 2026-12-16; not a detection indicator for network controls",
+        "distribution": "5"
+      },
+      {
+        "uuid": "c37ce233-2ed3-5f2c-b70b-53b2911d4cc8",
+        "type": "text",
+        "category": "Other",
+        "value": "+74954632704",
+        "to_ids": false,
+        "comment": "Context, fake \"hotline\" phone number shown on kit final pages, on 1 live node(s) on 2026-12-16; not a detection indicator for network controls",
+        "distribution": "5"
+      },
+      {
+        "uuid": "04bb40b7-b80f-534c-af25-878478e00d0b",
+        "type": "text",
+        "category": "Other",
+        "value": "+74954927277",
+        "to_ids": false,
+        "comment": "Context, fake \"hotline\" phone number shown on kit final pages, on 1 live node(s) on 2026-12-16; not a detection indicator for network controls",
+        "distribution": "5"
+      },
+      {
+        "uuid": "8139bf97-2af7-51fe-b43d-facc7e0ae3d0",
+        "type": "text",
+        "category": "Other",
+        "value": "+74958330086",
+        "to_ids": false,
+        "comment": "Context, fake \"hotline\" phone number shown on kit final pages, on 2 live node(s) on 2026-12-16; not a detection indicator for network controls",
+        "distribution": "5"
+      },
+      {
+        "uuid": "1c9096a6-222d-5c44-a7dd-db330d316e42",
+        "type": "text",
+        "category": "Other",
+        "value": "+79153699552",
+        "to_ids": false,
+        "comment": "Context, fake \"hotline\" phone number shown on kit final pages, on 1 live node(s) on 2026-12-16; not a detection indicator for network controls",
+        "distribution": "5"
+      },
+      {
+        "uuid": "0145b7c0-56c1-565f-9614-36be2d50bbd3",
+        "type": "text",
+        "category": "Other",
+        "value": "+79164585117",
+        "to_ids": false,
+        "comment": "Context, fake \"hotline\" phone number shown on kit final pages, on 1 live node(s) on 2026-12-16; not a detection indicator for network controls",
+        "distribution": "5"
+      },
+      {
+        "uuid": "00007a1b-2448-52fd-a311-6743e7c4f4a2",
+        "type": "text",
+        "category": "Other",
+        "value": "+79198104093",
+        "to_ids": false,
+        "comment": "Context, fake \"hotline\" phone number shown on kit final pages, on 1 live node(s) on 2026-12-16; not a detection indicator for network controls",
+        "distribution": "5"
+      },
+      {
+        "uuid": "00847742-d762-58ad-b6f0-e0a3bd4e8a81",
+        "type": "text",
+        "category": "Other",
+        "value": "+79616575879",
+        "to_ids": false,
+        "comment": "Context, fake \"hotline\" phone number shown on kit final pages, on 1 live node(s) on 2026-12-16; not a detection indicator for network controls",
+        "distribution": "5"
+      },
+      {
+        "uuid": "66631340-03e5-5761-b863-fc78ebe12cac",
+        "type": "text",
+        "category": "Other",
+        "value": "+79770788389",
+        "to_ids": false,
+        "comment": "Context, fake \"hotline\" phone number shown on kit final pages, on 1 live node(s) on 2026-12-16; not a detection indicator for network controls",
+        "distribution": "5"
+      },
+      {
+        "uuid": "cb9f7238-3e25-55d9-82a5-479abd8e75e1",
+        "type": "text",
+        "category": "Other",
+        "value": "+79790891692",
+        "to_ids": false,
+        "comment": "Context, fake \"hotline\" phone number shown on kit final pages, on 1 live node(s) on 2026-12-16; not a detection indicator for network controls",
+        "distribution": "5"
+      },
+      {
+        "uuid": "f0ced076-8f02-50f6-bdf0-fb953dd2eb17",
+        "type": "text",
+        "category": "Other",
+        "value": "+79801369307",
+        "to_ids": false,
+        "comment": "Context, fake \"hotline\" phone number shown on kit final pages, on 2 live node(s) on 2026-12-16; not a detection indicator for network controls",
+        "distribution": "5"
+      },
+      {
+        "uuid": "b85e6b4c-242b-5903-b445-c757d5c2396a",
+        "type": "text",
+        "category": "Other",
+        "value": "+79866551441",
+        "to_ids": false,
+        "comment": "Context, fake \"hotline\" phone number shown on kit final pages, on 2 live node(s) on 2026-12-16; not a detection indicator for network controls",
+        "distribution": "5"
+      },
+      {
+        "uuid": "bd723479-a14d-5b0d-b05d-e59e93e2b9bd",
+        "type": "text",
+        "category": "Other",
+        "value": "+79866563271",
+        "to_ids": false,
+        "comment": "Context, fake \"hotline\" phone number shown on kit final pages, on 2 live node(s) on 2026-12-16; not a detection indicator for network controls",
+        "distribution": "5"
+      },
+      {
+        "uuid": "bffe2163-54a8-55eb-bddf-e19987aa0a87",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "06d6e49c3f6acbb5491dd0308253bfc20c8dbd896e23345f22efafdb735c20e8",
+        "to_ids": true,
+        "comment": "SHA-256 of HTTP response body: /loading/ «Проверка безопасности — Госуслуги»",
+        "distribution": "5"
+      },
+      {
+        "uuid": "7cc074ce-462a-55e4-812e-931b6a71164c",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "008590d3e0d2f6fb839715890030d60a724702d3ad3f5249bec2a8c54296aa64",
+        "to_ids": true,
+        "comment": "SHA-256 of HTTP response body: /loading/ «Выполнение запросов»",
+        "distribution": "5"
+      },
+      {
+        "uuid": "d2c9796d-d365-5fd3-b575-1b2f6709a9b8",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "ab45d31c15e07aa81cef48cfdf2afa07582ad28dbb50b9e05514ae083e8672b2",
+        "to_ids": true,
+        "comment": "SHA-256 of HTTP response body: /go/ «Яндекс Плюс — Управление подпиской»",
+        "distribution": "5"
+      },
+      {
+        "uuid": "d832a684-e81c-566a-b25f-2e3dc11d1a87",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "a15e5a783e4f99868eaffad0ca0aac434648b020706136407ae5604ad6035e85",
+        "to_ids": true,
+        "comment": "SHA-256 of HTTP response body: /info/ «Экстренное уведомление»",
+        "distribution": "5"
+      },
+      {
+        "uuid": "cc338f2b-0f78-5cab-a00d-0f2ca66b559e",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "9abf7a07fed8a5594734ab744fc1a3387f9620b838012918fd31c9ca53ce180a",
+        "to_ids": true,
+        "comment": "SHA-256 of HTTP response body: /login/ «Яндекс Плюс — Подтверждение»",
+        "distribution": "5"
+      },
+      {
+        "uuid": "c2516128-568e-500b-8132-62f83bfba178",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "bee5b399a4491bd4c4ac8381569b41a4a0b4167623ee50371f8df2bc678bb069",
+        "to_ids": true,
+        "comment": "SHA-256 of HTTP response body: /logo.png линии «Яндекс Плюс»",
+        "distribution": "5"
+      },
+      {
+        "uuid": "dfb42a99-5352-5441-b0d2-421b800f9853",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "6db2728a7bb61b84269bead9219ceaf5cf3a61e7a1b692a775cfe678431ff6b8",
+        "to_ids": true,
+        "comment": "SHA-256 of HTTP response body: /panel, сборка 1",
+        "distribution": "5"
+      },
+      {
+        "uuid": "ce48187b-5d70-52bd-9117-701c57535443",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "2b642f3946ce6eaf8f2435e02235b3f408aadd22340b0f429057755880397e84",
+        "to_ids": true,
+        "comment": "SHA-256 of HTTP response body: /panel, сборка 2",
+        "distribution": "5"
+      },
+      {
+        "uuid": "74fb2ba1-15c2-54c7-9b22-22e7721cafa1",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "3f968b088ce9c6defda9c4ed0f23f951e2715b100dc2ec9356441ce2607a405b",
+        "to_ids": true,
+        "comment": "SHA-256 of HTTP response body: Заглушка корня «Для перехода используйте персональную ссылку.»",
+        "distribution": "5"
+      },
+      {
+        "uuid": "75afb76c-64b6-5f51-8163-74aba2039b1a",
+        "type": "email-src",
+        "category": "Payload delivery",
+        "value": "alybccszsqau@mail.ru",
+        "to_ids": false,
+        "comment": "Disposable free-mail sender of the lure email",
+        "distribution": "5"
+      },
+      {
+        "uuid": "6c9501ec-e257-5208-abc3-39e1ebf915d6",
+        "type": "text",
+        "category": "Other",
+        "value": "Почта России - Уведомляет о получении письма.",
+        "to_ids": false,
+        "comment": "Context, subject of the lure email; not a detection indicator on its own",
+        "distribution": "5"
+      }
+    ],
+    "Tag": [
+      {
+        "name": "tlp:clear"
+      },
+      {
+        "name": "type:OSINT"
+      },
+      {
+        "name": "mitre-attack:T1589"
+      },
+      {
+        "name": "mitre-attack:T1585.002"
+      },
+      {
+        "name": "mitre-attack:T1583.003"
+      },
+      {
+        "name": "mitre-attack:T1588.004"
+      },
+      {
+        "name": "mitre-attack:T1566.001"
+      },
+      {
+        "name": "mitre-attack:T1566.002"
+      },
+      {
+        "name": "mitre-attack:T1204.001"
+      },
+      {
+        "name": "mitre-attack:T1036"
+      },
+      {
+        "name": "mitre-attack:T1125"
+      },
+      {
+        "name": "mitre-attack:T1657"
+      },
+      {
+        "name": "label:phishing"
+      },
+      {
+        "name": "label:pdf-lure"
+      },
+      {
+        "name": "label:callback-phishing"
+      },
+      {
+        "name": "label:phone-fraud"
+      },
+      {
+        "name": "label:gosuslugi"
+      },
+      {
+        "name": "label:russia"
+      },
+      {
+        "name": "label:cybercrime"
+      },
+      {
+        "name": "label:incident-report"
+      }
+    ]
+  }
+}

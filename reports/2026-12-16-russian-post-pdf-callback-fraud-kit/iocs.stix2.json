@@ -1,0 +1,6480 @@
+{
+  "type": "bundle",
+  "id": "bundle--32dcaa41-bcd5-533e-b5bf-5e99bd04b775",
+  "objects": [
+    {
+      "type": "identity",
+      "spec_version": "2.1",
+      "id": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "created": "2026-02-13T00:00:00Z",
+      "modified": "2026-02-13T00:00:00Z",
+      "name": "FDC Threat Intelligence",
+      "identity_class": "organization",
+      "description": "Threat intelligence from a distributed honeypot network and incident investigations."
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--c6b6521c-9e47-5212-b4c1-37412cab271a",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "\"Russian Post\" Emails with a Personalised PDF: a Platform for Phone Fraud Crews",
+      "published": "2026-12-16T00:00:00Z",
+      "report_types": [
+        "threat-report"
+      ],
+      "object_refs": [
+        "indicator--d395ae67-ae17-5daa-a6fc-7b2f47428a2f",
+        "indicator--64492a98-f1cf-5e1c-97af-d3e32f4dcc7b",
+        "indicator--84b16da7-b595-5ecd-b282-6f5df1263cf3",
+        "indicator--f8859c93-e7cb-5be2-94dd-93f0e86633df",
+        "indicator--7d609148-7048-594d-90ca-b3ad81b8f348",
+        "indicator--fc606a70-7b12-55db-88d8-399f1e4a62cf",
+        "indicator--87a91a32-903b-5926-8974-f5c0bf0080e1",
+        "indicator--21ac2ed0-8d95-52f0-840c-713606eb31a3",
+        "indicator--0ddbdf37-55ca-532b-a21a-bf8d25b537ed",
+        "indicator--39f2643b-c1e2-51e5-b14f-76338e116af4",
+        "indicator--fde83186-d5d2-55d1-b582-47db54371f04",
+        "indicator--1c8f535f-a602-5783-8d9f-f8ff4181ecd9",
+        "indicator--81c2ea35-47d6-5657-bcae-eb74a2cf8e0b",
+        "indicator--fd752381-c704-561f-bd86-64ec2339dd5d",
+        "indicator--614520df-58a3-5218-b6f6-2301256f6e51",
+        "indicator--7a4d2936-fe96-54ce-9250-2f44a36ecd88",
+        "indicator--ea108f51-8f7f-50b4-9dc2-e4822d8ac5d7",
+        "indicator--f2b162d3-dbda-52be-acb4-331b3ff41351",
+        "indicator--f82fb8d0-4c97-52ea-ba3e-ac1fbb048d5f",
+        "indicator--a312e3fd-1d80-5a7d-b531-9adfe15f6642",
+        "indicator--7a0f4693-528e-56e1-b72e-17c86fc59ea5",
+        "indicator--b790cd13-5058-511e-8416-1bd016b57347",
+        "indicator--361324f2-c299-5d96-9420-7c671ee5616c",
+        "indicator--3c58478e-8c23-5f2e-b9fe-88bf107bf246",
+        "indicator--11fd3ecf-d3a4-5b7d-947d-ce9b9a4bf4ca",
+        "indicator--717bdb55-9fc8-59f2-93c8-8a92c602f232",
+        "indicator--0a49313d-bdf0-5551-9c47-49a9c72a72bb",
+        "indicator--726b0530-cda0-5373-89f1-933cc399d6e7",
+        "indicator--291a28e3-e01d-5347-b3d4-706e87bcdd81",
+        "indicator--d42310e1-0649-5ec2-bb78-22bb425f611a",
+        "indicator--c688469c-2d76-58ef-b5d3-1291ae45e4b1",
+        "indicator--1f594be9-9e8a-5d4d-a08e-ef93edcb6e05",
+        "indicator--59b5a396-40c0-561b-8ac8-5df42b13a673",
+        "indicator--2685af22-9871-5ba9-9e67-ca1d7a5191f5",
+        "indicator--876d9bed-8373-53f3-81fc-cb68f5b5ea2d",
+        "indicator--cce1dead-0244-5f39-9235-6f3cbb0d5c63",
+        "indicator--c1f35e2e-25af-5d0c-9f55-4d47286e5a2b",
+        "indicator--291b3ec4-a9da-5310-9c87-13a07f47622e",
+        "indicator--77a3eee5-69bb-5bde-82ff-c5c8abc68f13",
+        "indicator--8f886777-5dcb-5a4f-9ab6-2ab9f6bed044",
+        "indicator--86030998-a659-5bae-aa23-c86bf35e2f6f",
+        "indicator--93e5a340-e118-59dd-8372-41a157130d9e",
+        "indicator--be33be13-caff-5ca7-b1d1-5634693ee050",
+        "indicator--caaf1ed1-3ec0-5187-8930-b3fccba22ee2",
+        "indicator--e7d51042-5369-5b2f-b218-033c6620577d",
+        "indicator--7d38aebf-8aa9-5404-8382-895e5b946929",
+        "indicator--f76c6d6f-3c38-5f9b-8a29-2a5cd531c5ac",
+        "indicator--f1ffca18-ecdb-5c74-b252-ed0c0585d7be",
+        "indicator--9e1976e5-e2f4-544f-b4cf-64e7bd52581e",
+        "indicator--54614973-e7fd-5613-a631-fc90cfe47efa",
+        "indicator--d074eb6d-7ba0-5bff-afc2-00d9a9012537",
+        "indicator--5b48f57c-2b8f-5c65-a2ec-047f8f250e5d",
+        "indicator--6e3d2558-873b-517c-9457-a55e571a8000",
+        "indicator--1fe59ef1-4faf-5702-b394-8dc68a7c795e",
+        "indicator--a54adc41-8c7d-5206-b4f3-fc61514cff5e",
+        "indicator--2f92ebbf-b161-55b7-97c6-b1074435bc86",
+        "indicator--324a16de-1a08-52f6-beea-9a02a27cb6f7",
+        "indicator--ddcff9e6-5782-5a1a-bbc1-ed174268bc70",
+        "indicator--fe72e9ad-fdb5-59c2-b845-ac21a6e4f463",
+        "indicator--471a840f-9306-5f29-a587-20c6eaefea40",
+        "indicator--3fb2d7d6-1a66-5a16-8731-ab8b97eebe2d",
+        "indicator--60678dfb-ec91-56bc-aba2-5c0a7ca5d6ee",
+        "indicator--ae7ba01b-0a6b-57ae-b8f1-2fe60b52529e",
+        "indicator--d28fb8e2-08f7-552c-8af3-636bb274949f",
+        "indicator--5e7721a8-4039-52f7-a791-3c4f380d242c",
+        "indicator--c2d7a2fb-d1f3-503f-94bf-4f92d3a2b3ef",
+        "indicator--aa433f76-eae0-5dd5-a917-a038cd70fbc6",
+        "indicator--03d44f11-b356-56c2-8ecc-d514c9bbfa8f",
+        "indicator--d022e649-4870-5b1b-94c1-76635327e615",
+        "indicator--033a3fa9-a7c0-5265-9d1f-51f431904be3",
+        "indicator--2ca836e3-d9bb-59f4-b3fa-9db620dd040b",
+        "indicator--f0fb22d1-c6f7-56ad-9a4f-a7e0cc98f229",
+        "indicator--837059f0-2e6a-57c0-a633-b693c8d18266",
+        "indicator--3922d71e-7b3f-51f6-b0ed-c9c1314ce7ce",
+        "indicator--cf7c988d-106d-546c-b1d6-84aa608deeb0",
+        "indicator--da28e5ca-1fc9-57e9-86e7-ee53bdcdb357",
+        "indicator--f25cdb6c-8f87-5b3c-853b-d624cab81c90",
+        "indicator--501bb2c0-bbbc-5ee4-8af8-a8325d4a29dc",
+        "indicator--e0e16f3c-4e5f-537f-9c5d-438dfb76116f",
+        "indicator--64ecab69-6ab0-50db-bad1-e54c6c369e3f",
+        "indicator--ead24f42-e955-547e-87bc-81496e94f60b",
+        "indicator--1b763cb3-2c4c-5f0e-9d0d-71b826f3e4b4",
+        "indicator--a97404db-1124-5c54-9772-e5b96bf2ad4b",
+        "indicator--31bceb1e-4ced-5fe3-959e-59411d1f96c2",
+        "indicator--efc62708-2596-5272-895e-0ea01715fc6f",
+        "indicator--c22bcf6a-e6e0-5a0a-b35d-b265ee15a35d",
+        "indicator--0472e41e-6e1c-5846-a3f7-677237e599e9",
+        "indicator--e1b661f3-a0f9-5927-a994-7d0109f8a948"
+      ],
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d395ae67-ae17-5daa-a6fc-7b2f47428a2f",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 2.27.168.8",
+      "description": "Kit node observed 2026-12-16, ports 45291; Личный кабинет МФЦ — Безопасность учётной записи",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '2.27.168.8']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--64492a98-f1cf-5e1c-97af-d3e32f4dcc7b",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 2.27.168.54",
+      "description": "Kit node observed 2026-12-16, ports 443; Внимание: аккаунт Госуслуг взломан",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '2.27.168.54']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--84b16da7-b595-5ecd-b282-6f5df1263cf3",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 2.27.168.60",
+      "description": "Kit node observed 2026-12-16, ports 443; Личный кабинет МФЦ — Безопасность учётной записи",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '2.27.168.60']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f8859c93-e7cb-5be2-94dd-93f0e86633df",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 2.27.168.97",
+      "description": "Kit node observed 2026-12-16, ports 443; Внимание: аккаунт Госуслуг взломан",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '2.27.168.97']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7d609148-7048-594d-90ca-b3ad81b8f348",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 2.27.168.100",
+      "description": "Kit node observed 2026-12-16, ports 45291; Личный кабинет — Безопасность учётной записи",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '2.27.168.100']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fc606a70-7b12-55db-88d8-399f1e4a62cf",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 2.27.168.118",
+      "description": "Kit node observed 2026-12-16, ports 45291; Личный кабинет МФЦ — Безопасность учётной записи",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '2.27.168.118']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--87a91a32-903b-5926-8974-f5c0bf0080e1",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 2.27.168.124",
+      "description": "Kit node observed 2026-12-16, ports 45291; Личный кабинет МФЦ — Безопасность учётной записи",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '2.27.168.124']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--21ac2ed0-8d95-52f0-840c-713606eb31a3",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 2.27.168.142",
+      "description": "Kit node observed 2026-12-16, ports 443/5000; Внимание: аккаунт Госуслуг взломан",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '2.27.168.142']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0ddbdf37-55ca-532b-a21a-bf8d25b537ed",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 2.27.168.147",
+      "description": "Kit node observed 2026-12-16, ports 443; Внимание: аккаунт Госуслуг взломан",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '2.27.168.147']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--39f2643b-c1e2-51e5-b14f-76338e116af4",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 37.16.75.179",
+      "description": "Kit node observed 2026-12-16, ports 29603; Госуслуги — уведомление",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '37.16.75.179']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fde83186-d5d2-55d1-b582-47db54371f04",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 37.16.75.181",
+      "description": "Kit node observed 2026-12-16, ports 29603; Госуслуги — уведомление",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '37.16.75.181']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1c8f535f-a602-5783-8d9f-f8ff4181ecd9",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 37.16.75.185",
+      "description": "Kit node observed 2026-12-16, ports 29603; Госуслуги — уведомление",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '37.16.75.185']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--81c2ea35-47d6-5657-bcae-eb74a2cf8e0b",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 45.86.62.212",
+      "description": "Kit node observed 2026-12-16, ports 443; Обнаружен несанкционированный вход",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '45.86.62.212']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fd752381-c704-561f-bd86-64ec2339dd5d",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 45.88.104.144",
+      "description": "Kit node observed 2026-12-16, ports 8000; Экстренное уведомление",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '45.88.104.144']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--614520df-58a3-5218-b6f6-2301256f6e51",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 45.88.104.177",
+      "description": "Kit node observed 2026-12-16, ports 8000; Экстренное уведомление",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '45.88.104.177']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7a4d2936-fe96-54ce-9250-2f44a36ecd88",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 45.88.104.199",
+      "description": "Kit node observed 2026-12-16, ports 8000; Экстренное уведомление",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '45.88.104.199']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ea108f51-8f7f-50b4-9dc2-e4822d8ac5d7",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 45.88.104.236",
+      "description": "Kit node observed 2026-12-16, ports 8000; Экстренное уведомление",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '45.88.104.236']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f2b162d3-dbda-52be-acb4-331b3ff41351",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 45.88.104.252",
+      "description": "Kit node observed 2026-12-16, ports 8000; Экстренное уведомление",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '45.88.104.252']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f82fb8d0-4c97-52ea-ba3e-ac1fbb048d5f",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 80.85.141.126",
+      "description": "Kit node observed 2026-12-16, ports 443; Экстренное уведомление",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '80.85.141.126']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a312e3fd-1d80-5a7d-b531-9adfe15f6642",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 80.85.141.166",
+      "description": "Kit node observed 2026-12-16, ports 443; Экстренное уведомление",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '80.85.141.166']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7a0f4693-528e-56e1-b72e-17c86fc59ea5",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 85.11.181.0",
+      "description": "Kit node observed 2026-12-16, ports 45291; Личный кабинет — Безопасность учётной записи",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '85.11.181.0']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b790cd13-5058-511e-8416-1bd016b57347",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 85.11.181.2",
+      "description": "Kit node observed 2026-12-16, ports 443/5000; Внимание: аккаунт Госуслуг взломан",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '85.11.181.2']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--361324f2-c299-5d96-9420-7c671ee5616c",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 85.11.181.9",
+      "description": "Kit node observed 2026-12-16, ports 443; Внимание: аккаунт Госуслуг взломан",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '85.11.181.9']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3c58478e-8c23-5f2e-b9fe-88bf107bf246",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 85.11.181.10",
+      "description": "Kit node observed 2026-12-16, ports 443; Внимание: аккаунт Госуслуг взломан",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '85.11.181.10']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--11fd3ecf-d3a4-5b7d-947d-ce9b9a4bf4ca",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 85.239.146.68",
+      "description": "Kit node observed 2026-12-16, ports 42912; Внимание: аккаунт Госуслуг взломан",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '85.239.146.68']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--717bdb55-9fc8-59f2-93c8-8a92c602f232",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 91.92.43.234",
+      "description": "Kit node observed 2026-12-16, ports 5000; Внимание: аккаунт Госуслуг взломан",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '91.92.43.234']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0a49313d-bdf0-5551-9c47-49a9c72a72bb",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 93.152.212.194",
+      "description": "Kit node observed 2026-12-16, ports 443; Внимание: аккаунт Госуслуг взломан",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '93.152.212.194']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--726b0530-cda0-5373-89f1-933cc399d6e7",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 93.152.213.29",
+      "description": "Kit node observed 2026-12-16, ports 443/5000; Внимание: аккаунт Госуслуг взломан",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '93.152.213.29']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--291a28e3-e01d-5347-b3d4-706e87bcdd81",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 93.152.215.157",
+      "description": "Kit node observed 2026-12-16, ports 443; Внимание: аккаунт Госуслуг взломан",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '93.152.215.157']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d42310e1-0649-5ec2-bb78-22bb425f611a",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 94.26.41.148",
+      "description": "Kit node observed 2026-12-16, ports 443; Внимание: аккаунт Госуслуг взломан",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '94.26.41.148']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c688469c-2d76-58ef-b5d3-1291ae45e4b1",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 94.156.33.183",
+      "description": "Kit node observed 2026-12-16, ports 29603; Мос.ру — уведомление",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '94.156.33.183']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1f594be9-9e8a-5d4d-a08e-ef93edcb6e05",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 94.156.33.226",
+      "description": "Kit node observed 2026-12-16, ports 29603; Госуслуги — уведомление",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '94.156.33.226']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--59b5a396-40c0-561b-8ac8-5df42b13a673",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 94.156.33.245",
+      "description": "Kit node observed 2026-12-16, ports 44718; Госуслуги — уведомление",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '94.156.33.245']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2685af22-9871-5ba9-9e67-ca1d7a5191f5",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 96.62.103.23",
+      "description": "Kit node observed 2026-12-16, ports 443/5000; Внимание: аккаунт Госуслуг взломан",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '96.62.103.23']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--876d9bed-8373-53f3-81fc-cb68f5b5ea2d",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 96.62.103.27",
+      "description": "Kit node observed 2026-12-16, ports 5000; Уведомление безопасности",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '96.62.103.27']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cce1dead-0244-5f39-9235-6f3cbb0d5c63",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 96.62.103.48",
+      "description": "Kit node observed 2026-12-16, ports 443; Внимание: аккаунт Госуслуг взломан",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '96.62.103.48']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c1f35e2e-25af-5d0c-9f55-4d47286e5a2b",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 145.63.146.3",
+      "description": "Kit node observed 2026-12-16, ports 443; Экстренное уведомление",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '145.63.146.3']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--291b3ec4-a9da-5310-9c87-13a07f47622e",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 156.9.126.204",
+      "description": "Kit node observed 2026-12-16, ports 443; Внимание: аккаунт Госуслуг взломан",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '156.9.126.204']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--77a3eee5-69bb-5bde-82ff-c5c8abc68f13",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 156.9.126.241",
+      "description": "Kit node observed 2026-12-16, ports 443/5000; Уведомление безопасности",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '156.9.126.241']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8f886777-5dcb-5a4f-9ab6-2ab9f6bed044",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 156.9.126.242",
+      "description": "Kit node observed 2026-12-16, ports 45291; Личный кабинет — Безопасность учётной записи",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '156.9.126.242']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--86030998-a659-5bae-aa23-c86bf35e2f6f",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 156.9.126.243",
+      "description": "Kit node observed 2026-12-16, ports 443; Личный кабинет МФЦ — Мои документы",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '156.9.126.243']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--93e5a340-e118-59dd-8372-41a157130d9e",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 185.80.234.22",
+      "description": "Kit node observed 2026-12-16, ports 8000; Экстренное уведомление",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '185.80.234.22']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--be33be13-caff-5ca7-b1d1-5634693ee050",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 185.80.234.146",
+      "description": "Kit node observed 2026-12-16, ports 8000; Экстренное уведомление",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '185.80.234.146']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--caaf1ed1-3ec0-5187-8930-b3fccba22ee2",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 185.80.234.220",
+      "description": "Kit node observed 2026-12-16, ports 8000; Экстренное уведомление",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '185.80.234.220']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e7d51042-5369-5b2f-b218-033c6620577d",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 185.80.234.239",
+      "description": "Kit node observed 2026-12-16, ports 8000; Экстренное уведомление",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '185.80.234.239']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7d38aebf-8aa9-5404-8382-895e5b946929",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 185.100.85.39",
+      "description": "Kit node observed 2026-12-16, ports 29603; Госуслуги — уведомление",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '185.100.85.39']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f76c6d6f-3c38-5f9b-8a29-2a5cd531c5ac",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 194.76.227.237",
+      "description": "Kit node observed 2026-12-16, ports 443; Срочное предупреждение — Госуслуги",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '194.76.227.237']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f1ffca18-ecdb-5c74-b252-ed0c0585d7be",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 212.162.153.117",
+      "description": "Kit node observed 2026-12-16, ports 8000; Экстренное уведомление",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '212.162.153.117']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9e1976e5-e2f4-544f-b4cf-64e7bd52581e",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 212.162.153.121",
+      "description": "Kit node observed 2026-12-16, ports 8000; Экстренное уведомление",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '212.162.153.121']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--54614973-e7fd-5613-a631-fc90cfe47efa",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 89.124.108.213",
+      "description": "Host of the voice-call gateway / STUN-TURN domains (VDSINA)",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '89.124.108.213']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d074eb6d-7ba0-5bff-afc2-00d9a9012537",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "IP: 144.124.250.217",
+      "description": "Host of the voice-call gateway / STUN-TURN domains (VDSINA)",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '144.124.250.217']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5b48f57c-2b8f-5c65-a2ec-047f8f250e5d",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "DOMAIN: 1-fsldfjksljfs.site",
+      "description": "Line C lure domain (court notice / subscription renewal)",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = '1-fsldfjksljfs.site']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6e3d2558-873b-517c-9457-a55e571a8000",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "DOMAIN: ayandohs.help",
+      "description": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'ayandohs.help']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1fe59ef1-4faf-5702-b394-8dc68a7c795e",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "DOMAIN: briyan.info",
+      "description": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'briyan.info']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a54adc41-8c7d-5206-b4f3-fc61514cff5e",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "DOMAIN: donyandon.info",
+      "description": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'donyandon.info']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2f92ebbf-b161-55b7-97c6-b1074435bc86",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "DOMAIN: fanyan.info",
+      "description": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'fanyan.info']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--324a16de-1a08-52f6-beea-9a02a27cb6f7",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "DOMAIN: fivetrenodhsaoookd.com.de",
+      "description": "Line C lure domain (court notice / subscription renewal)",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'fivetrenodhsaoookd.com.de']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ddcff9e6-5782-5a1a-bbc1-ed174268bc70",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "DOMAIN: helpmeyand.help",
+      "description": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'helpmeyand.help']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fe72e9ad-fdb5-59c2-b845-ac21a6e4f463",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "DOMAIN: helpmeyandex.click",
+      "description": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'helpmeyandex.click']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--471a840f-9306-5f29-a587-20c6eaefea40",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "DOMAIN: helpyandx.info",
+      "description": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'helpyandx.info']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3fb2d7d6-1a66-5a16-8731-ab8b97eebe2d",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "DOMAIN: henya.info",
+      "description": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'henya.info']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--60678dfb-ec91-56bc-aba2-5c0a7ca5d6ee",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "DOMAIN: kufdhskfdghkahgkjsfdhghfdslkghslkd.com",
+      "description": "Line C lure domain (court notice / subscription renewal)",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'kufdhskfdghkahgkjsfdhghfdslkghslkd.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ae7ba01b-0a6b-57ae-b8f1-2fe60b52529e",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "DOMAIN: mackenzi.info",
+      "description": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'mackenzi.info']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d28fb8e2-08f7-552c-8af3-636bb274949f",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "DOMAIN: mamayan.info",
+      "description": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'mamayan.info']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5e7721a8-4039-52f7-a791-3c4f380d242c",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "DOMAIN: matayaka.info",
+      "description": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'matayaka.info']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c2d7a2fb-d1f3-503f-94bf-4f92d3a2b3ef",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "DOMAIN: media-link-node.net",
+      "description": "STUN/TURN server of the in-browser voice call",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'media-link-node.net']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aa433f76-eae0-5dd5-a917-a038cd70fbc6",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "DOMAIN: net-sys-node.net",
+      "description": "WebSocket gateway of the in-browser voice call (wss://.../ws/client/)",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'net-sys-node.net']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--03d44f11-b356-56c2-8ecc-d514c9bbfa8f",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "DOMAIN: premiumyan.info",
+      "description": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'premiumyan.info']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d022e649-4870-5b1b-94c1-76635327e615",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "DOMAIN: proplans.help",
+      "description": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'proplans.help']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--033a3fa9-a7c0-5265-9d1f-51f431904be3",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "DOMAIN: proyand.help",
+      "description": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'proyand.help']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2ca836e3-d9bb-59f4-b3fa-9db620dd040b",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "DOMAIN: revyan.help",
+      "description": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'revyan.help']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f0fb22d1-c6f7-56ad-9a4f-a7e0cc98f229",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "DOMAIN: rospisyan.info",
+      "description": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'rospisyan.info']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--837059f0-2e6a-57c0-a633-b693c8d18266",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "DOMAIN: sudoviy.ru",
+      "description": "Registered 2026-12-16 (REG.RU), resolves to kit node 85.11.181.10; probably prepared for the court-notice lure, not yet seen in mailings",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'sudoviy.ru']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3922d71e-7b3f-51f6-b0ed-c9c1314ce7ce",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "DOMAIN: ya3yan.info",
+      "description": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'ya3yan.info']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cf7c988d-106d-546c-b1d6-84aa608deeb0",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "DOMAIN: yanda.center",
+      "description": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'yanda.center']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--da28e5ca-1fc9-57e9-86e7-ee53bdcdb357",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "DOMAIN: yandexhelp.click",
+      "description": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'yandexhelp.click']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f25cdb6c-8f87-5b3c-853b-d624cab81c90",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "DOMAIN: yandyan.info",
+      "description": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'yandyan.info']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--501bb2c0-bbbc-5ee4-8af8-a8325d4a29dc",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "DOMAIN: yanpod.info",
+      "description": "Line A lure domain (Yandex Plus subscription management), registered via Regery, hosted at NovoServe",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'yanpod.info']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e0e16f3c-4e5f-537f-9c5d-438dfb76116f",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "SHA256: 06d6e49c3f6acbb5491dd0308253bfc20c8dbd896e23345f22efafdb735c20e8",
+      "description": "SHA-256 of HTTP response body: /loading/ «Проверка безопасности — Госуслуги»",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = '06d6e49c3f6acbb5491dd0308253bfc20c8dbd896e23345f22efafdb735c20e8']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--64ecab69-6ab0-50db-bad1-e54c6c369e3f",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "SHA256: 008590d3e0d2f6fb839715890030d60a724702d3ad3f5249bec2a8c54296aa64",
+      "description": "SHA-256 of HTTP response body: /loading/ «Выполнение запросов»",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = '008590d3e0d2f6fb839715890030d60a724702d3ad3f5249bec2a8c54296aa64']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ead24f42-e955-547e-87bc-81496e94f60b",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "SHA256: ab45d31c15e07aa81cef48cfdf2afa07582ad28dbb50b9e05514ae083e8672b2",
+      "description": "SHA-256 of HTTP response body: /go/ «Яндекс Плюс — Управление подпиской»",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = 'ab45d31c15e07aa81cef48cfdf2afa07582ad28dbb50b9e05514ae083e8672b2']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1b763cb3-2c4c-5f0e-9d0d-71b826f3e4b4",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "SHA256: a15e5a783e4f99868eaffad0ca0aac434648b020706136407ae5604ad6035e85",
+      "description": "SHA-256 of HTTP response body: /info/ «Экстренное уведомление»",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = 'a15e5a783e4f99868eaffad0ca0aac434648b020706136407ae5604ad6035e85']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a97404db-1124-5c54-9772-e5b96bf2ad4b",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "SHA256: 9abf7a07fed8a5594734ab744fc1a3387f9620b838012918fd31c9ca53ce180a",
+      "description": "SHA-256 of HTTP response body: /login/ «Яндекс Плюс — Подтверждение»",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = '9abf7a07fed8a5594734ab744fc1a3387f9620b838012918fd31c9ca53ce180a']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--31bceb1e-4ced-5fe3-959e-59411d1f96c2",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "SHA256: bee5b399a4491bd4c4ac8381569b41a4a0b4167623ee50371f8df2bc678bb069",
+      "description": "SHA-256 of HTTP response body: /logo.png линии «Яндекс Плюс»",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = 'bee5b399a4491bd4c4ac8381569b41a4a0b4167623ee50371f8df2bc678bb069']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--efc62708-2596-5272-895e-0ea01715fc6f",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "SHA256: 6db2728a7bb61b84269bead9219ceaf5cf3a61e7a1b692a775cfe678431ff6b8",
+      "description": "SHA-256 of HTTP response body: /panel, сборка 1",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = '6db2728a7bb61b84269bead9219ceaf5cf3a61e7a1b692a775cfe678431ff6b8']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c22bcf6a-e6e0-5a0a-b35d-b265ee15a35d",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "SHA256: 2b642f3946ce6eaf8f2435e02235b3f408aadd22340b0f429057755880397e84",
+      "description": "SHA-256 of HTTP response body: /panel, сборка 2",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = '2b642f3946ce6eaf8f2435e02235b3f408aadd22340b0f429057755880397e84']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0472e41e-6e1c-5846-a3f7-677237e599e9",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "SHA256: 3f968b088ce9c6defda9c4ed0f23f951e2715b100dc2ec9356441ce2607a405b",
+      "description": "SHA-256 of HTTP response body: Заглушка корня «Для перехода используйте персональную ссылку.»",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = '3f968b088ce9c6defda9c4ed0f23f951e2715b100dc2ec9356441ce2607a405b']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e1b661f3-a0f9-5927-a994-7d0109f8a948",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "name": "EMAIL: alybccszsqau@mail.ru",
+      "description": "Disposable free-mail sender of the lure email",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[email-addr:value = 'alybccszsqau@mail.ru']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-16T00:00:00Z",
+      "labels": [
+        "phishing",
+        "pdf-lure",
+        "callback-phishing",
+        "phone-fraud",
+        "gosuslugi",
+        "russia",
+        "cybercrime",
+        "incident-report"
+      ],
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1589"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1585.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.003"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.004"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1566.002"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.001"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        },
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1657"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--7a787d9f-aa32-5a83-acf8-cc11bf390458",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "abstract": "Context (not a detection indicator): +74950193236",
+      "content": "+74950193236 — Context, fake \"hotline\" phone number shown on kit final pages, on 4 live node(s) on 2026-12-16; not a detection indicator for network controls",
+      "object_refs": [
+        "report--c6b6521c-9e47-5212-b4c1-37412cab271a"
+      ]
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--3c162f7b-8951-5658-9ef2-406f7245f527",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "abstract": "Context (not a detection indicator): +74950656567",
+      "content": "+74950656567 — Context, fake \"hotline\" phone number shown on kit final pages, on 4 live node(s) on 2026-12-16; not a detection indicator for network controls",
+      "object_refs": [
+        "report--c6b6521c-9e47-5212-b4c1-37412cab271a"
+      ]
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--d9c8cc49-9f27-5f76-9c51-13847a9b8716",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "abstract": "Context (not a detection indicator): +74950855560",
+      "content": "+74950855560 — Context, fake \"hotline\" phone number shown on kit final pages, on 12 live node(s) on 2026-12-16; not a detection indicator for network controls",
+      "object_refs": [
+        "report--c6b6521c-9e47-5212-b4c1-37412cab271a"
+      ]
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--32ce9157-5c41-5f04-b212-7d2aac713a20",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "abstract": "Context (not a detection indicator): +74951090959",
+      "content": "+74951090959 — Context, fake \"hotline\" phone number shown on kit final pages, on 1 live node(s) on 2026-12-16; not a detection indicator for network controls",
+      "object_refs": [
+        "report--c6b6521c-9e47-5212-b4c1-37412cab271a"
+      ]
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--fd3daa9b-55c0-5f11-a925-5008b50cc099",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "abstract": "Context (not a detection indicator): +74951351871",
+      "content": "+74951351871 — Context, fake \"hotline\" phone number shown on kit final pages, on 12 live node(s) on 2026-12-16; not a detection indicator for network controls",
+      "object_refs": [
+        "report--c6b6521c-9e47-5212-b4c1-37412cab271a"
+      ]
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--735e495d-17c1-5f75-a8fa-72d2cc2cf96b",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "abstract": "Context (not a detection indicator): +74951795964",
+      "content": "+74951795964 — Context, fake \"hotline\" phone number shown on kit final pages, on 1 live node(s) on 2026-12-16; not a detection indicator for network controls",
+      "object_refs": [
+        "report--c6b6521c-9e47-5212-b4c1-37412cab271a"
+      ]
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--8b442287-725c-5aef-bf43-655a7f015020",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "abstract": "Context (not a detection indicator): +74951855695",
+      "content": "+74951855695 — Context, fake \"hotline\" phone number shown on kit final pages, on 7 live node(s) on 2026-12-16; not a detection indicator for network controls",
+      "object_refs": [
+        "report--c6b6521c-9e47-5212-b4c1-37412cab271a"
+      ]
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--ecdd085a-4a33-5aca-9025-5df87bf7bec3",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "abstract": "Context (not a detection indicator): +74951855935",
+      "content": "+74951855935 — Context, fake \"hotline\" phone number shown on kit final pages, on 7 live node(s) on 2026-12-16; not a detection indicator for network controls",
+      "object_refs": [
+        "report--c6b6521c-9e47-5212-b4c1-37412cab271a"
+      ]
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--54bfbc82-a25f-5594-9555-2ce552c81ee5",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "abstract": "Context (not a detection indicator): +74952293043",
+      "content": "+74952293043 — Context, fake \"hotline\" phone number shown on kit final pages, on 4 live node(s) on 2026-12-16; not a detection indicator for network controls",
+      "object_refs": [
+        "report--c6b6521c-9e47-5212-b4c1-37412cab271a"
+      ]
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--2c9f4ecc-97e4-5c97-8008-4bd3b49d0dee",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "abstract": "Context (not a detection indicator): +74952294457",
+      "content": "+74952294457 — Context, fake \"hotline\" phone number shown on kit final pages, on 1 live node(s) on 2026-12-16; not a detection indicator for network controls",
+      "object_refs": [
+        "report--c6b6521c-9e47-5212-b4c1-37412cab271a"
+      ]
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--c1537408-119e-5713-8dcb-235555c13950",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "abstract": "Context (not a detection indicator): +74952412430",
+      "content": "+74952412430 — Context, fake \"hotline\" phone number shown on kit final pages, on 1 live node(s) on 2026-12-16; not a detection indicator for network controls",
+      "object_refs": [
+        "report--c6b6521c-9e47-5212-b4c1-37412cab271a"
+      ]
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--8a67e844-b0e1-5ecd-af50-3635d219e59d",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "abstract": "Context (not a detection indicator): +74952609772",
+      "content": "+74952609772 — Context, fake \"hotline\" phone number shown on kit final pages, on 4 live node(s) on 2026-12-16; not a detection indicator for network controls",
+      "object_refs": [
+        "report--c6b6521c-9e47-5212-b4c1-37412cab271a"
+      ]
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--39d65acd-0e81-5b91-87a3-cc0636f25b14",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "abstract": "Context (not a detection indicator): +74954632704",
+      "content": "+74954632704 — Context, fake \"hotline\" phone number shown on kit final pages, on 1 live node(s) on 2026-12-16; not a detection indicator for network controls",
+      "object_refs": [
+        "report--c6b6521c-9e47-5212-b4c1-37412cab271a"
+      ]
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--4d18f7c4-1871-5004-98f1-b5d09b247e87",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "abstract": "Context (not a detection indicator): +74954927277",
+      "content": "+74954927277 — Context, fake \"hotline\" phone number shown on kit final pages, on 1 live node(s) on 2026-12-16; not a detection indicator for network controls",
+      "object_refs": [
+        "report--c6b6521c-9e47-5212-b4c1-37412cab271a"
+      ]
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--f3d53e82-80b9-5e69-878e-8b51f4f12d75",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "abstract": "Context (not a detection indicator): +74958330086",
+      "content": "+74958330086 — Context, fake \"hotline\" phone number shown on kit final pages, on 2 live node(s) on 2026-12-16; not a detection indicator for network controls",
+      "object_refs": [
+        "report--c6b6521c-9e47-5212-b4c1-37412cab271a"
+      ]
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--64fd0382-4002-517d-9386-05e4c454f818",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "abstract": "Context (not a detection indicator): +79153699552",
+      "content": "+79153699552 — Context, fake \"hotline\" phone number shown on kit final pages, on 1 live node(s) on 2026-12-16; not a detection indicator for network controls",
+      "object_refs": [
+        "report--c6b6521c-9e47-5212-b4c1-37412cab271a"
+      ]
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--03fcd0b4-db47-57bc-89d7-01901ce12a30",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "abstract": "Context (not a detection indicator): +79164585117",
+      "content": "+79164585117 — Context, fake \"hotline\" phone number shown on kit final pages, on 1 live node(s) on 2026-12-16; not a detection indicator for network controls",
+      "object_refs": [
+        "report--c6b6521c-9e47-5212-b4c1-37412cab271a"
+      ]
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--5f44985b-e8c6-5745-9ffb-3d5fd67c5776",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "abstract": "Context (not a detection indicator): +79198104093",
+      "content": "+79198104093 — Context, fake \"hotline\" phone number shown on kit final pages, on 1 live node(s) on 2026-12-16; not a detection indicator for network controls",
+      "object_refs": [
+        "report--c6b6521c-9e47-5212-b4c1-37412cab271a"
+      ]
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--b0e12b39-ff59-5c22-a30a-c449eb6fe75c",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "abstract": "Context (not a detection indicator): +79616575879",
+      "content": "+79616575879 — Context, fake \"hotline\" phone number shown on kit final pages, on 1 live node(s) on 2026-12-16; not a detection indicator for network controls",
+      "object_refs": [
+        "report--c6b6521c-9e47-5212-b4c1-37412cab271a"
+      ]
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--af27ffd8-c259-5fdb-be99-ddef3da5da79",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "abstract": "Context (not a detection indicator): +79770788389",
+      "content": "+79770788389 — Context, fake \"hotline\" phone number shown on kit final pages, on 1 live node(s) on 2026-12-16; not a detection indicator for network controls",
+      "object_refs": [
+        "report--c6b6521c-9e47-5212-b4c1-37412cab271a"
+      ]
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--e1523cfe-8ddc-5094-bfb3-a21bbbf1fcfa",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "abstract": "Context (not a detection indicator): +79790891692",
+      "content": "+79790891692 — Context, fake \"hotline\" phone number shown on kit final pages, on 1 live node(s) on 2026-12-16; not a detection indicator for network controls",
+      "object_refs": [
+        "report--c6b6521c-9e47-5212-b4c1-37412cab271a"
+      ]
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--f646ce7c-b984-5d2d-aea1-fecb26fb91d4",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "abstract": "Context (not a detection indicator): +79801369307",
+      "content": "+79801369307 — Context, fake \"hotline\" phone number shown on kit final pages, on 2 live node(s) on 2026-12-16; not a detection indicator for network controls",
+      "object_refs": [
+        "report--c6b6521c-9e47-5212-b4c1-37412cab271a"
+      ]
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--3dd640d7-a4c1-5206-8f79-e93bf15a1b1d",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "abstract": "Context (not a detection indicator): +79866551441",
+      "content": "+79866551441 — Context, fake \"hotline\" phone number shown on kit final pages, on 2 live node(s) on 2026-12-16; not a detection indicator for network controls",
+      "object_refs": [
+        "report--c6b6521c-9e47-5212-b4c1-37412cab271a"
+      ]
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--cfbf5beb-34bf-54c8-9517-56649167adc7",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "abstract": "Context (not a detection indicator): +79866563271",
+      "content": "+79866563271 — Context, fake \"hotline\" phone number shown on kit final pages, on 2 live node(s) on 2026-12-16; not a detection indicator for network controls",
+      "object_refs": [
+        "report--c6b6521c-9e47-5212-b4c1-37412cab271a"
+      ]
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--c9229e2e-e5ad-5d3b-9a4a-06274323b963",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-16T00:00:00Z",
+      "created_by_ref": "identity--1c79b696-ef2d-56b1-b61b-98e2af977d08",
+      "abstract": "Context (not a detection indicator): Почта России - Уведомляет о получении письма.",
+      "content": "Почта России - Уведомляет о получении письма. — Context, subject of the lure email; not a detection indicator on its own",
+      "object_refs": [
+        "report--c6b6521c-9e47-5212-b4c1-37412cab271a"
+      ]
+    }
+  ]
+}
